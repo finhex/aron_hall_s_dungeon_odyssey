@@ -1,0 +1,599 @@
+=======================================================================================
+ITEM CLASSES DATA FILE
+=======================================================================================
+
+Type:
+  Ammo, Amulet, Armor, Belt, Boots, Bow, Food, Gloves, Helm, Key, Misc, 
+  Potion, Ring, Scepter, Scroll, Shield, Staff, Treasure, Wand, Weapon
+
+Consumption Type:
+  None, Food, Health, Mana
+
+Number of Requirements:
+  Number of requirements for this modifier.
+
+Requirement X Type:
+  Level Required:                         Character level required. 
+  Class Required:                         Character class required. 
+  Strength Required:                      Strength amount required. 
+  Dexterity Required:                     Dexterity amount required. 
+  Intelligence Required:                  Intelligence amount required. 
+  Constitution Required:                  Constitution amount required. 
+  Mana Required:                          Mana amount required. 
+  Health Required:                        Health amount required. 
+  
+Requirement X Amount:
+  Specific requirement amount. 
+
+Weapon Type:
+  Axe, Mace, Flail, Short Sword, Long Sword, Bow, Crossbow, Dagger, Sling, Spear
+  (This can be any type you wish. The above is a list of the types used as
+   proficiencies in the Spells.txt file)
+
+=======================================================================================
+*BEGIN*
+=======================================================================================
+
+Item Base Gold Value Mod Per Level Add Percent       := 20
+Item Consumption Value Mod Per Level Add Percent     := 20
+Item Defense Rating Mod Per Level Add Percent        := 20
+Item Durability Mod Per Level Add Percent            := 20
+Item Damage Min Mod Per Level Add Percent            := 20
+Item Damage Max Mod Per Level Add Percent            := 20
+Item Base Gold Value Mod Per Level Add Amt           := 0
+Item Consumption Value Mod Per Level Add Amt         := 0
+Item Defense Rating Mod Per Level Add Amt            := 0
+Item Durability Mod Per Level Add Amt                := 0
+Item Damage Min Mod Per Level Add Amt                := 0
+Item Damage Max Mod Per Level Add Amt                := 0
+Item Base Gold Value Base Amt Mod                    := 0
+Item Consumption Value Base Amt Mod                  := 0
+Item Defense Rating Base Amt Mod                     := 0
+Item Durability Base Amt Mod                         := 0
+Item Damage Min Base Amt Mod                         := 0
+Item Damage Max Base Amt Mod                         := 0
+
+//--------------------------------------------------------------------------------------
+// Food
+//--------------------------------------------------------------------------------------
+Class Name                                           := Food 3
+Name                                                 := Bread
+Description                                          := Food
+Type                                                 := Food
+Weapon Type                                          := None
+Picture Filename                                     := FoodBread.bmp
+Item Level Min                                       := 1
+Item Level Max                                       := 50
+Random Appearance Chance                             := TRUE
+Item Group                                           := None
+Weight                                               := 5
+Hands Required                                       := 0
+Event ID                                             := 0
+Base Gold Value                                      := 40
+Consumption Type                                     := Food
+Consumption Value                                    := 80
+Defense Rating                                       := 0
+Durability                                           := 0
+Is Ammo Type                                         := None
+Ammo Required                                        := None
+Use Sound File                                       := eat.wav
+Damage Amount Min                                    := 0
+Damage Amount Max                                    := 0
+Damage Maximum Range                                 := 0
+Damage Firing FX                                     := None
+Light Radius Generated                               := 0
+Light Number of Turns                                := 0
+Maximum Number Stacked                               := 0
+Random Min Number Found Stacked                      := 0
+Random Max Number Found Stacked                      := 0
+Can Have Additional Effects                          := TRUE
+Is Unique Item                                       := FALSE
+Number of Effects                                    := 0
+Number of Requirements                               := 0
+Number of Spells                                     := 0
+Key Group                                            :=
+
+//--------------------------------------------------------------------------------------
+// Red              = Health
+//--------------------------------------------------------------------------------------
+Class Name                                           := Potion Red 4
+Name                                                 := Potion
+Description                                          := Potion
+Type                                                 := Potion
+Weapon Type                                          := None
+Picture Filename                                     := PotionTallRed.bmp
+Item Level Min                                       := 1
+Item Level Max                                       := 50
+Random Appearance Chance                             := TRUE
+Item Group                                           := None
+Weight                                               := 5
+Hands Required                                       := 0
+Event ID                                             := 0
+Base Gold Value                                      := 150
+Consumption Type                                     := Health
+Consumption Value                                    := 50
+Defense Rating                                       := 0
+Durability                                           := 0
+Is Ammo Type                                         := None
+Ammo Required                                        := None
+Use Sound File                                       := drink.wav
+Damage Amount Min                                    := 0
+Damage Amount Max                                    := 0
+Damage Maximum Range                                 := 0
+Damage Firing FX                                     := None
+Light Radius Generated                               := 0
+Light Number of Turns                                := 0
+Maximum Number Stacked                               := 0
+Random Min Number Found Stacked                      := 0
+Random Max Number Found Stacked                      := 0
+Can Have Additional Effects                          := TRUE
+Is Unique Item                                       := FALSE
+Number of Effects                                    := 0
+Number of Requirements                               := 0
+Number of Spells                                     := 0
+Key Group                                            :=
+
+//--------------------------------------------------------------------------------------
+// Weapons
+//--------------------------------------------------------------------------------------
+Class Name                                           := Simple Dagger
+Name                                                 := Dagger
+Description                                          := Weapon
+Type                                                 := Weapon
+Weapon Type                                          := Dagger
+Picture Filename                                     := Dagger.bmp
+Item Level Min                                       := 1
+Random Appearance Chance                             := TRUE
+Item Group                                           := None
+Weight                                               := 10
+Hands Required                                       := 1
+Event ID                                             := 0
+Base Gold Value                                      := 50
+Consumption Type                                     := None
+Consumption Value                                    := 0
+Defense Rating                                       := 0
+Is Ammo Type                                         := None
+Ammo Required                                        := None
+Use Sound File                                       := short_s.wav
+Damage Amount Min                                    := 3
+Damage Amount Max                                    := 6
+Damage Maximum Range                                 := 0
+Damage Firing FX                                     := None
+Light Radius Generated                               := 0
+Light Number of Turns                                := 0
+Maximum Number Stacked                               := 0
+Random Min Number Found Stacked                      := 0
+Random Max Number Found Stacked                      := 0
+Can Have Additional Effects                          := TRUE
+Is Unique Item                                       := FALSE
+Number of Effects                                    := 0
+Number of Requirements                               := 0
+Number of Spells                                     := 0
+Key Group                                            :=
+
+Class Name                                           := Simple Wand
+Name                                                 := Wand
+Description                                          := Wand
+Type                                                 := Wand
+Weapon Type                                          := Wand
+Picture Filename                                     := WandSilverBronze.bmp
+Item Level Min                                       := 1
+Random Appearance Chance                             := TRUE
+Item Group                                           := None
+Weight                                               := 10
+Hands Required                                       := 1
+Event ID                                             := 0
+Base Gold Value                                      := 150
+Consumption Type                                     := None
+Consumption Value                                    := 0
+Defense Rating                                       := 0
+Is Ammo Type                                         := None
+Ammo Required                                        := None
+Use Sound File                                       := staff.wav
+Damage Amount Min                                    := 1
+Damage Amount Max                                    := 4
+Damage Maximum Range                                 := 0
+Damage Firing FX                                     := None
+Light Radius Generated                               := 0
+Light Number of Turns                                := 0
+Maximum Number Stacked                               := 0
+Random Min Number Found Stacked                      := 0
+Random Max Number Found Stacked                      := 0
+Can Have Additional Effects                          := TRUE
+Is Unique Item                                       := FALSE
+Number of Effects                                    := 0
+Number of Requirements                               := 0
+Number of Spells                                     := 0
+Key Group                                            :=
+
+Class Name                                           := Simple Staff
+Name                                                 := Staff
+Description                                          := Staff
+Type                                                 := Staff
+Weapon Type                                          := Staff
+Picture Filename                                     := StaffBronze.bmp
+Item Level Min                                       := 1
+Random Appearance Chance                             := TRUE
+Item Group                                           := None
+Weight                                               := 10
+Hands Required                                       := 2
+Event ID                                             := 0
+Base Gold Value                                      := 200
+Consumption Type                                     := None
+Consumption Value                                    := 0
+Defense Rating                                       := 0
+Is Ammo Type                                         := None
+Ammo Required                                        := None
+Use Sound File                                       := staff.wav
+Damage Amount Min                                    := 2
+Damage Amount Max                                    := 4
+Damage Maximum Range                                 := 0
+Damage Firing FX                                     := None
+Light Radius Generated                               := 0
+Light Number of Turns                                := 0
+Maximum Number Stacked                               := 0
+Random Min Number Found Stacked                      := 0
+Random Max Number Found Stacked                      := 0
+Can Have Additional Effects                          := TRUE
+Is Unique Item                                       := FALSE
+Number of Effects                                    := 0
+Number of Requirements                               := 0
+Number of Spells                                     := 0
+Key Group                                            :=
+
+Class Name                                           := Simple Scepter
+Name                                                 := Scepter
+Description                                          := Scepter
+Type                                                 := Scepter
+Weapon Type                                          := Scepter
+Picture Filename                                     := RodBronze.bmp
+Item Level Min                                       := 1
+Random Appearance Chance                             := TRUE
+Item Group                                           := None
+Weight                                               := 10
+Hands Required                                       := 1
+Event ID                                             := 0
+Base Gold Value                                      := 250
+Consumption Type                                     := None
+Consumption Value                                    := 0
+Defense Rating                                       := 0
+Is Ammo Type                                         := None
+Ammo Required                                        := None
+Use Sound File                                       := rod.wav
+Damage Amount Min                                    := 1
+Damage Amount Max                                    := 6
+Damage Maximum Range                                 := 0
+Damage Firing FX                                     := None
+Light Radius Generated                               := 0
+Light Number of Turns                                := 0
+Maximum Number Stacked                               := 0
+Random Min Number Found Stacked                      := 0
+Random Max Number Found Stacked                      := 0
+Can Have Additional Effects                          := TRUE
+Is Unique Item                                       := FALSE
+Number of Effects                                    := 0
+Number of Requirements                               := 0
+Number of Spells                                     := 0
+Key Group                                            :=
+
+Class Name                                           := Simple Short Sword
+Name                                                 := Short Sword
+Description                                          := Weapon
+Type                                                 := Weapon
+Weapon Type                                          := Short Sword
+Picture Filename                                     := SwordShort.bmp
+Item Level Min                                       := 1
+Random Appearance Chance                             := TRUE
+Item Group                                           := None
+Weight                                               := 30
+Hands Required                                       := 1
+Event ID                                             := 0
+Base Gold Value                                      := 200
+Consumption Type                                     := None
+Consumption Value                                    := 0
+Defense Rating                                       := 0
+Is Ammo Type                                         := None
+Ammo Required                                        := None
+Use Sound File                                       := long_s.wav
+Damage Amount Min                                    := 1
+Damage Amount Max                                    := 10
+Damage Maximum Range                                 := 0
+Damage Firing FX                                     := None
+Light Radius Generated                               := 0
+Light Number of Turns                                := 0
+Maximum Number Stacked                               := 0
+Random Min Number Found Stacked                      := 0
+Random Max Number Found Stacked                      := 0
+Can Have Additional Effects                          := TRUE
+Is Unique Item                                       := FALSE
+Number of Effects                                    := 0
+Number of Requirements                               := 0
+Number of Spells                                     := 0
+Key Group                                            :=
+
+Class Name                                           := Simple Mace
+Name                                                 := Mace
+Description                                          := Weapon
+Type                                                 := Weapon
+Weapon Type                                          := Mace
+Picture Filename                                     := Mace.bmp
+Item Level Min                                       := 1
+Random Appearance Chance                             := TRUE
+Item Group                                           := None
+Weight                                               := 20
+Hands Required                                       := 1
+Event ID                                             := 0
+Base Gold Value                                      := 100
+Consumption Type                                     := None
+Consumption Value                                    := 0
+Defense Rating                                       := 0
+Is Ammo Type                                         := None
+Ammo Required                                        := None
+Use Sound File                                       := mace.wav
+Damage Amount Min                                    := 2
+Damage Amount Max                                    := 8
+Damage Maximum Range                                 := 0
+Damage Firing FX                                     := None
+Light Radius Generated                               := 0
+Light Number of Turns                                := 0
+Maximum Number Stacked                               := 0
+Random Min Number Found Stacked                      := 0
+Random Max Number Found Stacked                      := 0
+Can Have Additional Effects                          := TRUE
+Is Unique Item                                       := FALSE
+Number of Effects                                    := 0
+Number of Requirements                               := 0
+Number of Spells                                     := 0
+Key Group                                            :=
+
+//--------------------------------------------------------------------------------------
+// Clothing
+//--------------------------------------------------------------------------------------
+Class Name                                           := Cloak 1
+Name                                                 := Cloak
+Description                                          := Armor
+Type                                                 := Armor
+Weapon Type                                          := None
+Picture Filename                                     := CloakBlue.bmp
+Item Level Min                                       := 1
+Random Appearance Chance                             := TRUE
+Item Group                                           := None
+Weight                                               := 60
+Hands Required                                       := 0
+Event ID                                             := 0
+Base Gold Value                                      := 100
+Consumption Type                                     := None
+Consumption Value                                    := 0
+Defense Rating                                       := 30
+Is Ammo Type                                         := None
+Ammo Required                                        := None
+Use Sound File                                       :=
+Damage Amount Min                                    := 0
+Damage Amount Max                                    := 0
+Damage Maximum Range                                 := 0
+Damage Firing FX                                     := None
+Light Radius Generated                               := 0
+Light Number of Turns                                := 0
+Maximum Number Stacked                               := 0
+Random Min Number Found Stacked                      := 0
+Random Max Number Found Stacked                      := 0
+Can Have Additional Effects                          := TRUE
+Is Unique Item                                       := FALSE
+Number of Effects                                    := 0
+Number of Requirements                               := 0
+Number of Spells                                     := 0
+Key Group                                            :=
+
+Class Name                                           := Cloak 2
+Name                                                 := Cloak
+Description                                          := Armor
+Type                                                 := Armor
+Weapon Type                                          := None
+Picture Filename                                     := CloakBrown.bmp
+Item Level Min                                       := 1
+Random Appearance Chance                             := TRUE
+Item Group                                           := None
+Weight                                               := 60
+Hands Required                                       := 0
+Event ID                                             := 0
+Base Gold Value                                      := 100
+Consumption Type                                     := None
+Consumption Value                                    := 0
+Defense Rating                                       := 30
+Is Ammo Type                                         := None
+Ammo Required                                        := None
+Use Sound File                                       :=
+Damage Amount Min                                    := 0
+Damage Amount Max                                    := 0
+Damage Maximum Range                                 := 0
+Damage Firing FX                                     := None
+Light Radius Generated                               := 0
+Light Number of Turns                                := 0
+Maximum Number Stacked                               := 0
+Random Min Number Found Stacked                      := 0
+Random Max Number Found Stacked                      := 0
+Can Have Additional Effects                          := TRUE
+Is Unique Item                                       := FALSE
+Number of Effects                                    := 0
+Number of Requirements                               := 0
+Number of Spells                                     := 0
+Key Group                                            :=
+
+Class Name                                           := Cloak 3
+Name                                                 := Cloak
+Description                                          := Armor
+Type                                                 := Armor
+Weapon Type                                          := None
+Picture Filename                                     := CloakDarkGrey.bmp
+Item Level Min                                       := 1
+Random Appearance Chance                             := TRUE
+Item Group                                           := None
+Weight                                               := 60
+Hands Required                                       := 0
+Event ID                                             := 0
+Base Gold Value                                      := 100
+Consumption Type                                     := None
+Consumption Value                                    := 0
+Defense Rating                                       := 30
+Is Ammo Type                                         := None
+Ammo Required                                        := None
+Use Sound File                                       :=
+Damage Amount Min                                    := 0
+Damage Amount Max                                    := 0
+Damage Maximum Range                                 := 0
+Damage Firing FX                                     := None
+Light Radius Generated                               := 0
+Light Number of Turns                                := 0
+Maximum Number Stacked                               := 0
+Random Min Number Found Stacked                      := 0
+Random Max Number Found Stacked                      := 0
+Can Have Additional Effects                          := TRUE
+Is Unique Item                                       := FALSE
+Number of Effects                                    := 0
+Number of Requirements                               := 0
+Number of Spells                                     := 0
+Key Group                                            :=
+
+Class Name                                           := Cloak 4
+Name                                                 := Cloak
+Description                                          := Armor
+Type                                                 := Armor
+Weapon Type                                          := None
+Picture Filename                                     := CloakGreen.bmp
+Item Level Min                                       := 1
+Random Appearance Chance                             := TRUE
+Item Group                                           := None
+Weight                                               := 60
+Hands Required                                       := 0
+Event ID                                             := 0
+Base Gold Value                                      := 100
+Consumption Type                                     := None
+Consumption Value                                    := 0
+Defense Rating                                       := 30
+Is Ammo Type                                         := None
+Ammo Required                                        := None
+Use Sound File                                       :=
+Damage Amount Min                                    := 0
+Damage Amount Max                                    := 0
+Damage Maximum Range                                 := 0
+Damage Firing FX                                     := None
+Light Radius Generated                               := 0
+Light Number of Turns                                := 0
+Maximum Number Stacked                               := 0
+Random Min Number Found Stacked                      := 0
+Random Max Number Found Stacked                      := 0
+Can Have Additional Effects                          := TRUE
+Is Unique Item                                       := FALSE
+Number of Effects                                    := 0
+Number of Requirements                               := 0
+Number of Spells                                     := 0
+Key Group                                            :=
+
+Class Name                                           := Robe 1
+Name                                                 := Robe
+Description                                          := Armor
+Type                                                 := Armor
+Weapon Type                                          := None
+Picture Filename                                     := RobeBlue.bmp
+Item Level Min                                       := 1
+Random Appearance Chance                             := TRUE
+Item Group                                           := None
+Weight                                               := 60
+Hands Required                                       := 0
+Event ID                                             := 0
+Base Gold Value                                      := 100
+Consumption Type                                     := None
+Consumption Value                                    := 0
+Defense Rating                                       := 30
+Is Ammo Type                                         := None
+Ammo Required                                        := None
+Use Sound File                                       :=
+Damage Amount Min                                    := 0
+Damage Amount Max                                    := 0
+Damage Maximum Range                                 := 0
+Damage Firing FX                                     := None
+Light Radius Generated                               := 0
+Light Number of Turns                                := 0
+Maximum Number Stacked                               := 0
+Random Min Number Found Stacked                      := 0
+Random Max Number Found Stacked                      := 0
+Can Have Additional Effects                          := TRUE
+Is Unique Item                                       := FALSE
+Number of Effects                                    := 0
+Number of Requirements                               := 0
+Number of Spells                                     := 0
+Key Group                                            :=
+
+Class Name                                           := Robe 2
+Name                                                 := Robe
+Description                                          := Armor
+Type                                                 := Armor
+Weapon Type                                          := None
+Picture Filename                                     := RobeGreen.bmp
+Item Level Min                                       := 1
+Random Appearance Chance                             := TRUE
+Item Group                                           := None
+Weight                                               := 60
+Hands Required                                       := 0
+Event ID                                             := 0
+Base Gold Value                                      := 100
+Consumption Type                                     := None
+Consumption Value                                    := 0
+Defense Rating                                       := 30
+Is Ammo Type                                         := None
+Ammo Required                                        := None
+Use Sound File                                       :=
+Damage Amount Min                                    := 0
+Damage Amount Max                                    := 0
+Damage Maximum Range                                 := 0
+Damage Firing FX                                     := None
+Light Radius Generated                               := 0
+Light Number of Turns                                := 0
+Maximum Number Stacked                               := 0
+Random Min Number Found Stacked                      := 0
+Random Max Number Found Stacked                      := 0
+Can Have Additional Effects                          := TRUE
+Is Unique Item                                       := FALSE
+Number of Effects                                    := 0
+Number of Requirements                               := 0
+Number of Spells                                     := 0
+Key Group                                            :=
+
+Class Name                                           := Robe 3
+Name                                                 := Robe
+Description                                          := Armor
+Type                                                 := Armor
+Weapon Type                                          := None
+Picture Filename                                     := RobePurple.bmp
+Item Level Min                                       := 1
+Random Appearance Chance                             := TRUE
+Item Group                                           := None
+Weight                                               := 60
+Hands Required                                       := 0
+Event ID                                             := 0
+Base Gold Value                                      := 100
+Consumption Type                                     := None
+Consumption Value                                    := 0
+Defense Rating                                       := 30
+Is Ammo Type                                         := None
+Ammo Required                                        := None
+Use Sound File                                       :=
+Damage Amount Min                                    := 0
+Damage Amount Max                                    := 0
+Damage Maximum Range                                 := 0
+Damage Firing FX                                     := None
+Light Radius Generated                               := 0
+Light Number of Turns                                := 0
+Maximum Number Stacked                               := 0
+Random Min Number Found Stacked                      := 0
+Random Max Number Found Stacked                      := 0
+Can Have Additional Effects                          := TRUE
+Is Unique Item                                       := FALSE
+Number of Effects                                    := 0
+Number of Requirements                               := 0
+Number of Spells                                     := 0
+Key Group                                            :=
+
+=======================================================================================
+*END*
+=======================================================================================

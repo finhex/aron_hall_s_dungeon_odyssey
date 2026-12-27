@@ -1,0 +1,576 @@
+=======================================================================================
+MONSTER MODIFIERS DATA FILE
+=======================================================================================
+
+Monster Level Min, Monster Level Max:
+  The range of the monster level that this modifier can be applied.
+
+Name:
+  General description of modifier. 
+
+Number of Effects:
+  The number of effects which are applied for this modifier.
+
+Effect X Type:
+  See MasterEffectsDescr.txt.
+
+Effect X Min Amount:
+  Minimum amount of value. Value is generated at Min to Max. 
+
+Effect X Max Amount:
+  Maximum amount of value. Value is generated at Min to Max. 
+
+
+=======================================================================================
+*BEGIN*
+=======================================================================================
+
+Number of Modifier Groups                            := 3
+Modifier Group 1 Level Min                           := 1
+Modifier Group 1 Level Max                           := 5
+Modifier Group 1 Number of Chances                   := 2
+Modifier Group 1 Chance 1 Percent                    := 90
+Modifier Group 1 Chance 1 Num Modifiers              := 1
+Modifier Group 1 Chance 2 Percent                    := 10
+Modifier Group 1 Chance 2 Num Modifiers              := 2
+Modifier Group 2 Level Min                           := 6
+Modifier Group 2 Level Max                           := 10
+Modifier Group 2 Number of Chances                   := 3
+Modifier Group 2 Chance 1 Percent                    := 50
+Modifier Group 2 Chance 1 Num Modifiers              := 1
+Modifier Group 2 Chance 2 Percent                    := 30
+Modifier Group 2 Chance 2 Num Modifiers              := 2
+Modifier Group 2 Chance 3 Percent                    := 20
+Modifier Group 2 Chance 3 Num Modifiers              := 3
+Modifier Group 3 Level Min                           := 11
+Modifier Group 3 Level Max                           := 100
+Modifier Group 3 Number of Chances                   := 3
+Modifier Group 3 Chance 1 Percent                    := 50
+Modifier Group 3 Chance 1 Num Modifiers              := 2
+Modifier Group 3 Chance 2 Percent                    := 30
+Modifier Group 3 Chance 2 Num Modifiers              := 3
+Modifier Group 3 Chance 3 Percent                    := 20
+Modifier Group 3 Chance 3 Num Modifiers              := 4
+
+//---------------------------------------------------------------------------------------
+// Actual Modifiers
+//---------------------------------------------------------------------------------------
+Name                                                 := Copper Carapace
+Monster Level Min                                    := 1  
+Monster Level Max                                    := 5
+Number of Effects                                    := 2
+Effect 1 Type                                        := Monster Increase Defense Ability
+Effect 1 Min Amount                                  := 50
+Effect 1 Max Amount                                  := 50
+Effect 2 Type                                        := Monster Increase Damage Resistance
+Effect 2 Min Amount                                  := 20
+Effect 2 Max Amount                                  := 20
+
+Name                                                 := Iron Carapace
+Monster Level Min                                    := 6
+Monster Level Max                                    := 10  
+Number of Effects                                    := 2
+Effect 1 Type                                        := Monster Increase Defense Ability
+Effect 1 Min Amount                                  := 100
+Effect 1 Max Amount                                  := 100
+Effect 2 Type                                        := Monster Increase Damage Resistance
+Effect 2 Min Amount                                  := 40
+Effect 2 Max Amount                                  := 40
+
+Name                                                 := Steel Carapace
+Monster Level Min                                    := 11
+Monster Level Max                                    := 100  
+Number of Effects                                    := 2
+Effect 1 Type                                        := Monster Increase Defense Ability
+Effect 1 Min Amount                                  := 150
+Effect 1 Max Amount                                  := 150
+Effect 2 Type                                        := Monster Increase Damage Resistance
+Effect 2 Min Amount                                  := 60
+Effect 2 Max Amount                                  := 60
+
+Name                                                 := Minor Fire Resistance
+Monster Level Min                                    := 1
+Monster Level Max                                    := 5  
+Number of Effects                                    := 1
+Effect 1 Type                                        := Fire Resist
+Effect 1 Min Amount                                  := 50
+Effect 1 Max Amount                                  := 50
+
+Name                                                 := Fire Resistance
+Monster Level Min                                    := 6
+Monster Level Max                                    := 10  
+Number of Effects                                    := 1
+Effect 1 Type                                        := Fire Resist
+Effect 1 Min Amount                                  := 70
+Effect 1 Max Amount                                  := 70
+
+Name                                                 := Major Fire Resistance
+Monster Level Min                                    := 11
+Monster Level Max                                    := 100  
+Number of Effects                                    := 1
+Effect 1 Type                                        := Fire Resist
+Effect 1 Min Amount                                  := 90
+Effect 1 Max Amount                                  := 90
+
+Name                                                 := Minor Magic Resistance
+Monster Level Min                                    := 1
+Monster Level Max                                    := 5  
+Number of Effects                                    := 1
+Effect 1 Type                                        := Magic Resist
+Effect 1 Min Amount                                  := 50
+Effect 1 Max Amount                                  := 50
+
+Name                                                 := Magic Resistance
+Monster Level Min                                    := 6
+Monster Level Max                                    := 10  
+Number of Effects                                    := 1
+Effect 1 Type                                        := Magic Resist
+Effect 1 Min Amount                                  := 70
+Effect 1 Max Amount                                  := 70
+
+Name                                                 := Major Magic Resistance
+Monster Level Min                                    := 11
+Monster Level Max                                    := 100  
+Number of Effects                                    := 1
+Effect 1 Type                                        := Magic Resist
+Effect 1 Min Amount                                  := 90
+Effect 1 Max Amount                                  := 90
+
+Name                                                 := Minor Lightning Resistance
+Monster Level Min                                    := 1
+Monster Level Max                                    := 5  
+Number of Effects                                    := 1
+Effect 1 Type                                        := Lightning Resist
+Effect 1 Min Amount                                  := 50
+Effect 1 Max Amount                                  := 50
+
+Name                                                 := Lightning Resistance
+Monster Level Min                                    := 6
+Monster Level Max                                    := 10  
+Number of Effects                                    := 1
+Effect 1 Type                                        := Lightning Resist
+Effect 1 Min Amount                                  := 70
+Effect 1 Max Amount                                  := 70
+
+Name                                                 := Major Lightning Resistance
+Monster Level Min                                    := 11
+Monster Level Max                                    := 100  
+Number of Effects                                    := 1
+Effect 1 Type                                        := Lightning Resist
+Effect 1 Min Amount                                  := 90
+Effect 1 Max Amount                                  := 90
+
+Name                                                 := Minor Poison Resistance
+Monster Level Min                                    := 1
+Monster Level Max                                    := 5  
+Number of Effects                                    := 1
+Effect 1 Type                                        := Poison Resist
+Effect 1 Min Amount                                  := 50
+Effect 1 Max Amount                                  := 50
+
+Name                                                 := Poison Resistance
+Monster Level Min                                    := 6
+Monster Level Max                                    := 10  
+Number of Effects                                    := 1
+Effect 1 Type                                        := Poison Resist
+Effect 1 Min Amount                                  := 70
+Effect 1 Max Amount                                  := 70
+
+Name                                                 := Major Poison Resistance
+Monster Level Min                                    := 11
+Monster Level Max                                    := 100  
+Number of Effects                                    := 1
+Effect 1 Type                                        := Poison Resist
+Effect 1 Min Amount                                  := 90
+Effect 1 Max Amount                                  := 90
+
+Name                                                 := Minor Cold Resistance
+Monster Level Min                                    := 1
+Monster Level Max                                    := 5  
+Number of Effects                                    := 1
+Effect 1 Type                                        := Cold Resist
+Effect 1 Min Amount                                  := 50
+Effect 1 Max Amount                                  := 50
+
+Name                                                 := Cold Resistance
+Monster Level Min                                    := 6
+Monster Level Max                                    := 10  
+Number of Effects                                    := 1
+Effect 1 Type                                        := Cold Resist
+Effect 1 Min Amount                                  := 70
+Effect 1 Max Amount                                  := 70
+
+Name                                                 := Major Cold Resistance
+Monster Level Min                                    := 11
+Monster Level Max                                    := 100  
+Number of Effects                                    := 1
+Effect 1 Type                                        := Cold Resist
+Effect 1 Min Amount                                  := 90
+Effect 1 Max Amount                                  := 90
+
+Name                                                 := Minor Resist All
+Monster Level Min                                    := 1
+Monster Level Max                                    := 5  
+Number of Effects                                    := 1
+Effect 1 Type                                        := Resist All
+Effect 1 Min Amount                                  := 50
+Effect 1 Max Amount                                  := 50
+
+Name                                                 := Resist All
+Monster Level Min                                    := 6
+Monster Level Max                                    := 10  
+Number of Effects                                    := 1
+Effect 1 Type                                        := Resist All
+Effect 1 Min Amount                                  := 70
+Effect 1 Max Amount                                  := 70
+
+Name                                                 := Major Resist All
+Monster Level Min                                    := 11
+Monster Level Max                                    := 100  
+Number of Effects                                    := 1
+Effect 1 Type                                        := Resist All
+Effect 1 Min Amount                                  := 90
+Effect 1 Max Amount                                  := 90
+
+Name                                                 := Somewhat Wealthy
+Monster Level Min                                    := 1
+Monster Level Max                                    := 5  
+Number of Effects                                    := 1
+Effect 1 Type                                        := More Gold
+Effect 1 Min Amount                                  := 300
+Effect 1 Max Amount                                  := 300
+
+Name                                                 := Wealthy
+Monster Level Min                                    := 6
+Monster Level Max                                    := 10  
+Number of Effects                                    := 1
+Effect 1 Type                                        := More Gold
+Effect 1 Min Amount                                  := 400
+Effect 1 Max Amount                                  := 400
+
+Name                                                 := Very Wealthy
+Monster Level Min                                    := 11
+Monster Level Max                                    := 100  
+Number of Effects                                    := 1
+Effect 1 Type                                        := More Gold
+Effect 1 Min Amount                                  := 500
+Effect 1 Max Amount                                  := 500
+
+Name                                                 := Painful Strike
+Monster Level Min                                    := 1
+Monster Level Max                                    := 5  
+Number of Effects                                    := 2
+Effect 1 Type                                        := Monster Increase Min Damage
+Effect 1 Min Amount                                  := 50
+Effect 1 Max Amount                                  := 50
+Effect 2 Type                                        := Monster Increase Max Damage
+Effect 2 Min Amount                                  := 50
+Effect 2 Max Amount                                  := 50
+
+Name                                                 := Damaging Strike
+Monster Level Min                                    := 6
+Monster Level Max                                    := 10  
+Number of Effects                                    := 2
+Effect 1 Type                                        := Monster Increase Min Damage
+Effect 1 Min Amount                                  := 100
+Effect 1 Max Amount                                  := 100
+Effect 2 Type                                        := Monster Increase Max Damage
+Effect 2 Min Amount                                  := 100
+Effect 2 Max Amount                                  := 100
+
+Name                                                 := Deadly Strike
+Monster Level Min                                    := 11
+Monster Level Max                                    := 100  
+Number of Effects                                    := 2
+Effect 1 Type                                        := Monster Increase Min Damage
+Effect 1 Min Amount                                  := 150
+Effect 1 Max Amount                                  := 150
+Effect 2 Type                                        := Monster Increase Max Damage
+Effect 2 Min Amount                                  := 150
+Effect 2 Max Amount                                  := 150
+
+Name                                                 := Battle Skilled
+Monster Level Min                                    := 1
+Monster Level Max                                    := 5  
+Number of Effects                                    := 3
+Effect 1 Type                                        := Monster Increase Attack Ability
+Effect 1 Min Amount                                  := 50
+Effect 1 Max Amount                                  := 50
+Effect 2 Type                                        := Monster Increase Damage Resistance
+Effect 2 Min Amount                                  := 10
+Effect 2 Max Amount                                  := 10
+Effect 3 Type                                        := Monster Increase Health
+Effect 3 Min Amount                                  := 20
+Effect 3 Max Amount                                  := 20
+
+Name                                                 := Battle Master
+Monster Level Min                                    := 6
+Monster Level Max                                    := 10  
+Number of Effects                                    := 3
+Effect 1 Type                                        := Monster Increase Attack Ability
+Effect 1 Min Amount                                  := 100
+Effect 1 Max Amount                                  := 100
+Effect 2 Type                                        := Monster Increase Damage Resistance
+Effect 2 Min Amount                                  := 20
+Effect 2 Max Amount                                  := 20
+Effect 3 Type                                        := Monster Increase Health
+Effect 3 Min Amount                                  := 40
+Effect 3 Max Amount                                  := 40
+
+Name                                                 := Battle Lord
+Monster Level Min                                    := 11
+Monster Level Max                                    := 100 
+Number of Effects                                    := 3
+Effect 1 Type                                        := Monster Increase Attack Ability
+Effect 1 Min Amount                                  := 150
+Effect 1 Max Amount                                  := 150
+Effect 2 Type                                        := Monster Increase Damage Resistance
+Effect 2 Min Amount                                  := 30
+Effect 2 Max Amount                                  := 30
+Effect 3 Type                                        := Monster Increase Health
+Effect 3 Min Amount                                  := 60
+Effect 3 Max Amount                                  := 60
+
+Name                                                 := Minor Mana Leech
+Monster Level Min                                    := 1
+Monster Level Max                                    := 5  
+Number of Effects                                    := 1
+Effect 1 Type                                        := Mana Stolen
+Effect 1 Min Amount                                  := 10
+Effect 1 Max Amount                                  := 10
+
+Name                                                 := Mana Leech
+Monster Level Min                                    := 6
+Monster Level Max                                    := 10  
+Number of Effects                                    := 1
+Effect 1 Type                                        := Mana Stolen
+Effect 1 Min Amount                                  := 20
+Effect 1 Max Amount                                  := 20
+
+Name                                                 := Major Mana Leech
+Monster Level Min                                    := 11
+Monster Level Max                                    := 100 
+Number of Effects                                    := 1
+Effect 1 Type                                        := Mana Stolen
+Effect 1 Min Amount                                  := 30
+Effect 1 Max Amount                                  := 30
+
+Name                                                 := Minor Life Leech
+Monster Level Min                                    := 1
+Monster Level Max                                    := 5  
+Number of Effects                                    := 1
+Effect 1 Type                                        := Life Stolen
+Effect 1 Min Amount                                  := 10
+Effect 1 Max Amount                                  := 10
+
+Name                                                 := Life Leech
+Monster Level Min                                    := 6
+Monster Level Max                                    := 10  
+Number of Effects                                    := 1
+Effect 1 Type                                        := Life Stolen
+Effect 1 Min Amount                                  := 20
+Effect 1 Max Amount                                  := 20
+
+Name                                                 := Major Life Leech
+Monster Level Min                                    := 11
+Monster Level Max                                    := 100 
+Number of Effects                                    := 1
+Effect 1 Type                                        := Life Stolen
+Effect 1 Min Amount                                  := 30
+Effect 1 Max Amount                                  := 30
+
+Name                                                 := Minor Regeneration
+Monster Level Min                                    := 1
+Monster Level Max                                    := 5  
+Number of Effects                                    := 1
+Effect 1 Type                                        := Life Regeneration
+Effect 1 Min Amount                                  := 4
+Effect 1 Max Amount                                  := 4
+
+Name                                                 := Regeneration
+Monster Level Min                                    := 6
+Monster Level Max                                    := 10  
+Number of Effects                                    := 1
+Effect 1 Type                                        := Life Regeneration
+Effect 1 Min Amount                                  := 8
+Effect 1 Max Amount                                  := 8
+
+Name                                                 := Major Regeneration
+Monster Level Min                                    := 11
+Monster Level Max                                    := 100 
+Number of Effects                                    := 1
+Effect 1 Type                                        := Life Regeneration
+Effect 1 Min Amount                                  := 12
+Effect 1 Max Amount                                  := 12
+
+Name                                                 := Minor Spikes
+Monster Level Min                                    := 1
+Monster Level Max                                    := 5  
+Number of Effects                                    := 1
+Effect 1 Type                                        := Attacker Takes Damage
+Effect 1 Min Amount                                  := 4
+Effect 1 Max Amount                                  := 4
+
+Name                                                 := Spikes
+Monster Level Min                                    := 6
+Monster Level Max                                    := 10  
+Number of Effects                                    := 1
+Effect 1 Type                                        := Attacker Takes Damage
+Effect 1 Min Amount                                  := 8
+Effect 1 Max Amount                                  := 8
+
+Name                                                 := Major Spikes
+Monster Level Min                                    := 11
+Monster Level Max                                    := 100 
+Number of Effects                                    := 1
+Effect 1 Type                                        := Attacker Takes Damage
+Effect 1 Min Amount                                  := 12
+Effect 1 Max Amount                                  := 12
+
+Name                                                 := Minor Piercing Attack
+Monster Level Min                                    := 1
+Monster Level Max                                    := 5  
+Number of Effects                                    := 1
+Effect 1 Type                                        := Attack Ignores Targets Defense
+Effect 1 Min Amount                                  := 20
+Effect 1 Max Amount                                  := 20
+
+Name                                                 := Piercing Attack
+Monster Level Min                                    := 6
+Monster Level Max                                    := 10  
+Number of Effects                                    := 1
+Effect 1 Type                                        := Attack Ignores Targets Defense
+Effect 1 Min Amount                                  := 40
+Effect 1 Max Amount                                  := 40
+
+Name                                                 := Major Piercing Attack
+Monster Level Min                                    := 11
+Monster Level Max                                    := 100 
+Number of Effects                                    := 1
+Effect 1 Type                                        := Attack Ignores Targets Defense
+Effect 1 Min Amount                                  := 60
+Effect 1 Max Amount                                  := 60
+
+Name                                                 := Ice Touch
+Monster Level Min                                    := 1
+Monster Level Max                                    := 5  
+Number of Effects                                    := 1
+Effect 1 Type                                        := Cold Damage
+Effect 1 Min Amount                                  := 1
+Effect 1 Max Amount                                  := 5
+
+Name                                                 := Frost Touch
+Monster Level Min                                    := 6
+Monster Level Max                                    := 10  
+Number of Effects                                    := 1
+Effect 1 Type                                        := Cold Damage
+Effect 1 Min Amount                                  := 6
+Effect 1 Max Amount                                  := 10
+
+Name                                                 := Blizzard Touch
+Monster Level Min                                    := 11
+Monster Level Max                                    := 100 
+Number of Effects                                    := 1
+Effect 1 Type                                        := Cold Damage
+Effect 1 Min Amount                                  := 11
+Effect 1 Max Amount                                  := 15
+
+Name                                                 := Burning Touch
+Monster Level Min                                    := 1
+Monster Level Max                                    := 5  
+Number of Effects                                    := 1
+Effect 1 Type                                        := Fire Damage
+Effect 1 Min Amount                                  := 1
+Effect 1 Max Amount                                  := 5
+
+Name                                                 := Flame Touch
+Monster Level Min                                    := 6
+Monster Level Max                                    := 10  
+Number of Effects                                    := 1
+Effect 1 Type                                        := Fire Damage
+Effect 1 Min Amount                                  := 6
+Effect 1 Max Amount                                  := 10
+
+Name                                                 := Inferno Touch
+Monster Level Min                                    := 11
+Monster Level Max                                    := 100 
+Number of Effects                                    := 1
+Effect 1 Type                                        := Fire Damage
+Effect 1 Min Amount                                  := 11
+Effect 1 Max Amount                                  := 15
+
+Name                                                 := Zap Touch
+Monster Level Min                                    := 1
+Monster Level Max                                    := 5  
+Number of Effects                                    := 1
+Effect 1 Type                                        := Lightning Damage
+Effect 1 Min Amount                                  := 1
+Effect 1 Max Amount                                  := 5
+
+Name                                                 := Shocking Touch
+Monster Level Min                                    := 6
+Monster Level Max                                    := 10  
+Number of Effects                                    := 1
+Effect 1 Type                                        := Lightning Damage
+Effect 1 Min Amount                                  := 6
+Effect 1 Max Amount                                  := 10
+
+Name                                                 := Lightning Touch
+Monster Level Min                                    := 11
+Monster Level Max                                    := 100 
+Number of Effects                                    := 1
+Effect 1 Type                                        := Lightning Damage
+Effect 1 Min Amount                                  := 11
+Effect 1 Max Amount                                  := 15
+
+Name                                                 := Enchanted Touch
+Monster Level Min                                    := 1
+Monster Level Max                                    := 5  
+Number of Effects                                    := 1
+Effect 1 Type                                        := Magic Damage
+Effect 1 Min Amount                                  := 1
+Effect 1 Max Amount                                  := 5
+
+Name                                                 := Cursed Touch
+Monster Level Min                                    := 6
+Monster Level Max                                    := 10  
+Number of Effects                                    := 1
+Effect 1 Type                                        := Magic Damage
+Effect 1 Min Amount                                  := 6
+Effect 1 Max Amount                                  := 10
+
+Name                                                 := Death Touch
+Monster Level Min                                    := 11
+Monster Level Max                                    := 100 
+Number of Effects                                    := 1
+Effect 1 Type                                        := Magic Damage
+Effect 1 Min Amount                                  := 11
+Effect 1 Max Amount                                  := 15
+
+Name                                                 := Poison Touch
+Monster Level Min                                    := 1
+Monster Level Max                                    := 5  
+Number of Effects                                    := 1
+Effect 1 Type                                        := Poison Damage
+Effect 1 Min Amount                                  := 1
+Effect 1 Max Amount                                  := 5
+
+Name                                                 := Diseased Touch
+Monster Level Min                                    := 6
+Monster Level Max                                    := 10  
+Number of Effects                                    := 1
+Effect 1 Type                                        := Poison Damage
+Effect 1 Min Amount                                  := 6
+Effect 1 Max Amount                                  := 10
+
+Name                                                 := Pestilence Touch
+Monster Level Min                                    := 11
+Monster Level Max                                    := 100 
+Number of Effects                                    := 1
+Effect 1 Type                                        := Poison Damage
+Effect 1 Min Amount                                  := 11
+Effect 1 Max Amount                                  := 15
+
+=======================================================================================
+*END*
+=======================================================================================

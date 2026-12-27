@@ -1,0 +1,56 @@
+=======================================================================================
+QUESTS DATA FILE
+=======================================================================================
+
+
+=======================================================================================
+*BEGIN*
+=======================================================================================
+
+Quest ID                                             := 1
+Name                                                 := Crown of the Magis
+Description                                          := Return the Crown of the Magis to the constible in Nurtred.
+Visible                                              := True
+Experience for Completion                            := 50000
+Game Over                                            := True
+Completion Num Paragraphs                            := 1
+Completion Paragraph 1                               := With the Crown of the Magis returned, the kingdom of Luretania is now at peace. The army of the undead has returned to the dark pit from which it came. King Kurtan has sent his best regards and most heartfelt thanks for your valiant deeds. The King has invited you to join him in the royal palace where the position of Master At Arms awaits you. 
+
+Quest ID                                             := 2
+Name                                                 := Lost Billy
+Description                                          := Find Billy in the city of Tarlumain.
+Visible                                              := False
+Experience for Completion                            := 2000
+Game Over                                            := False
+Completion Num Paragraphs                            := 0
+
+Quest ID                                             := 3
+Name                                                 := The Giant Purple Cave Worm
+Description                                          := Kill the giant purple worm that lives in the caves under the city of Tarlumain.
+Visible                                              := False
+Experience for Completion                            := 5000
+Game Over                                            := False
+Completion Num Paragraphs                            := 0
+
+Quest ID                                             := 4
+Name                                                 := The Silver Wand of Yardul
+Description                                          := Find the Silver Wand of Yardul in the Tarlumain dungeon and return it to Azrad.
+Visible                                              := False
+Experience for Completion                            := 10000
+Game Over                                            := False
+Completion Num Paragraphs                            := 0
+
+Quest ID                                             := 5
+Name                                                 := King of the Orcs
+Description                                          := Kill the King of the Orcs in the Tarlumain temple.
+Visible                                              := False
+Experience for Completion                            := 15000
+Game Over                                            := False
+Completion Num Paragraphs                            := 0
+
+=======================================================================================
+*END*
+=======================================================================================
+
+
+

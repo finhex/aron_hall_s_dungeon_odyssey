@@ -1,0 +1,17 @@
+23:07:23.153 Process path: C:\Dungeon Odyssey\DungOdy.exe
+23:07:23.154 Environment variable __COMPAT_LAYER = "DWM8And16BitMitigation RunAsAdmin WinXPSp2"
+23:07:23.154 Loading DDrawCompat dynamically from C:\Dungeon Odyssey\DDraw.dll
+23:07:23.206 DDrawCompat loaded successfully
+23:07:23.494 Installing display mode hooks
+23:07:23.499 Installing registry hooks
+23:07:23.499 Installing Direct3D driver hooks
+23:07:23.499 Installing Win32 hooks
+23:07:23.506 Hooking user mode display driver: C:\Windows\System32\DriverStore\FileRepository\nvmdi.inf_amd64_faac8d1bca70beae\nvldumd.dll+0x22bd0
+23:07:23.652 Dynamic vertex buffers are available
+23:07:23.652 Dynamic index buffers are available
+23:07:23.655 Checking source color key support: passed
+23:07:23.658 Installing DirectDraw hooks
+23:07:23.662 Installing Direct3D hooks
+23:07:23.672 Installing GDI hooks
+23:07:23.681 Finished installing hooks
+23:07:33.533 DDrawCompat detached successfully

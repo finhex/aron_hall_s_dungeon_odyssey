@@ -1,0 +1,93 @@
+Utilities for Dungeon Odyssey
+-------------------------------------------
+
+Command Line Options for DungOdy.exe:
+
+-mapgen                   
+Runs the program in Map Generator mode. This mode will allow
+you to generate maps from the XXXX_Tiles.txt file. This is
+a good way to see how the map will layout from the tiles.
+  Controls:
+    Choose Module button: 
+      This will display the select module window so that you can 
+      pick which module you are working on.
+    Generate Map button: 
+      This will generate the selected map from the selection list. 
+      You must select a Tile from the Selection List first. 
+    File Selection List: 
+      This lists all of the Tile files that are available to generate 
+      maps from. This list will be populated after you select a Module. 
+    Overview Map: 
+      This displays the overview map for the entire map. A red square 
+      shows which section you are currently looking at. You can click 
+      on this map to jump to a particular section.
+    Main Display:                          
+      This is the main display for the map. You will see a blue tile
+      overlay depicting all of the tile locations on the screen. 
+
+
+-tilegen
+Runs the program in Tile Generator mode. This mode will allow
+you to create tiles to add to the XXX_Tiles.txt file. When you
+press save tile, a text file will be generated in the Do directory
+that can be added to your master XXXX_Tiles.txt file. You'll 
+probably still need to do some tweaking to the file so that it
+connects properly (fields such as Tile Name, Connection Type, etc.
+will still need to be filled out). 
+  Controls:
+    Choose Module button: 
+      This will display the select module window so that you can 
+      pick which module you are working on.
+    Load Terrain File button: 
+      This will load the terrain file that you have selected in the 
+      Selection list. 
+    Save Tile button:
+      Saves the tile to a text file in the current directory. Each file
+      will be sequentially named starting with Tile_1.txt and so on. 
+    File Selection List: 
+      This lists all of the Terrain files that are available to use in 
+      this module. This list will be populated after you select a Module. 
+    Tile Selection List: 
+      Once you've loaded a Terrain File, this list will display all of the
+      terrain tiles that you can use to draw your tile. 
+    Main Display:                          
+      This is the main display for the map. You will see a blue tile
+      overlay depicting all of the tile locations on the screen. 
+    Main Display Left-Mouse click:
+      When you click on a tile, the currently selected Tile Selection will
+      be placed here.
+    Main Display Right-Mouse click:
+      When you click on a tile, it will be erased. 
+    Main Display Ctrl-Left-Mouse click:
+      When you click on a tile that is filled, this will set the Tile 
+      Selection List so that it selects this type of terrain. Think of this
+      as an eyedropper. 
+    F1 - F8:
+      This will clear the current tile and display the tile stored in this slot.
+    Ctrl F1 - F8:
+      This will copy the current tile and store it in this slot. The tile is just
+      stored in memory and is not actually saved to disk. 
+    
+
+
+-tilegen -width2 -height2
+Same as tilegen mode except that the editor will allow you to 
+create a large section that is 2 tiles across by 2 tiles down. 
+When you save the tile, you will actually generate 4 tile files
+which represent a large 4 tile group that must go together.
+
+
+Other Programs:
+
+DataFileModifier.exe:
+  This program allows you to easily mass-edit items in a text data file. 
+
+ClassFileGenerator.exe:
+  This program allows you to generate XXXX_Terrain.txt, XXXX_ItemClasses.txt,
+XXXX_MonsterClasses.txt files. The program allows you to select basic bitmaps,
+assign some values, and then save the file.  
+
+StatGenerator.exe:
+  This program allows you to generate statistic tables for monster and item
+  class files. 
+

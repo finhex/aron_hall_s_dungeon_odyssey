@@ -1,0 +1,287 @@
+Dungeon Odyssey Version History
+------------------------------------------------------------------------------------
+
+Version 0.15:
+1.  Fixed   - Lockup when you closed the Select Character window. 
+2.  Added   - The Quests button will now glow red when you gain a new
+              quest, complete a quest, or fail a quest. 
+
+
+
+Version 0.14:
+1.  Changed - All documents are now PDF.
+2.  Added   - A progress bar will now display when you save or load a game. 
+3.  Fixed   - Fixed some minor problems with the Tile and Map Generators.
+
+
+
+Version 0.13:
+1.  Changed - Increased music volume. 
+2.  Added   - New female portraits from David Gervais. 
+
+
+
+Version 0.12:
+1.  Changed - Changed death sound.
+2.  Changed - Remove curse is now just on your character, not on items. 
+3.  Fixed   - Sometimes added experience could be higher that the experience
+              needed for next level. 
+4.  Fixed   - You can now close chests. 
+5.  Fixed   - The Module Text window will only allow you to scroll to the end
+              of the text. 
+6.  Fixed   - The game does not start until you close the Module Text window. 
+7.  Fixed   - Added descriptions for the "Sight Side Hidden" and "Sight Hidden
+              Layer" fields to the DungeonOdysseyDataFileFields.doc.
+8.  Fixed   - Clicking on an empty square in the Store would cause an error. 
+9.  Fixed   - Lanterns now have a greater light radius than torches. 
+10. Fixed   - The Candle Stands now generate light. 
+11. Fixed   - Torches, Lanterns, and Candles will only last a limited time until
+              they extinguish and disappear. 
+12. Fixed   - You were able to have a two-handed item in hand with another weapon
+              in the other hand through use of the Quick Equip Keys. 
+13. Fixed   - Due to the problems with giving an event item to a store, I've added
+              a "Give Item" window specifically for this purpose. 
+14. Fixed   - You cannot sell an "Event" item to a store. 
+
+
+
+Version 0.11:
+1.  Fixed   - The Quick Equip keys were not being kept across maps. 
+2.  Fixed   - Some walls would show incorrectly with a fence attached to it. 
+3.  Fixed   - Scroll of Create Food states its effects as -X to Hunger. 
+4.  Fixed   - Item Names were not being wrapped in the Sight display. 
+5.  Fixed   - The Sight display will now extend if more space is needed. 
+6.  Added   - Finished the Dungeon Odyssey Manual. 
+7.  Added   - Finished the Modding Dungeon Odyssey document. 
+8.  Fixed   - Items with Event IDs will not be available in the store. 
+
+
+
+Version 0.10:
+1.  Changed - New Icons for weapon proficiencies. 
+2.  Changed - There are now monsters in the wilderness.
+3.  Added   - New monsters for the wilderness - bears and wolves. 
+4.  Fixed   - Mouse pointer is hidden during progress displays. 
+5.  Added   - David Gervais has added some new sling pictures.
+6.  Fixed   - New lava bitmap and overview color for a Temple terrain.
+7.  Fixed   - Modules can now contain replacements for all data files and
+              pictures used by the game. The correct directory will need
+              to be present, but only the replacement/added files are needed
+              in the directory. 
+8.  Fixed   - Each character is stamped with an identifier indicating what
+              data set they were created with (id is in the module). You cannot
+              revive characters and use them in modules with different data sets.
+9.  Added   - You can now export your characters from a game at any time. Your 
+              character will also be automatically exported when you complete the
+              module. You can revive an exported character at any time. 
+10. Changed - Increased the number of monsters in the Ice Caves.
+11. Changed - Increased the light radius for torches. 
+12. Fixed   - Zombies were not marked as undead creatures. 
+13. Added   - Per Difficulty modifier increase in monster's speed. 
+14. Fixed   - Increased possible items per map to 900. 
+15. Added   - Game Speed setting in the Options window. 
+16. Fixed   - Put monsters back to their old speeds (just a little faster). 
+17. Fixed   - Player can only attack as fast as their speed allows. 
+18. Fixed   - Standing torches in the caves were not casting light. 
+19. Fixed   - You can now swap items by clicking one item over another. 
+20. Fixed   - Pressing the same window hotkey again will close the window. 
+21. Fixed   - The escape key will close most windows. 
+22. Added   - Added hotkey "I" to toggle Inventory dropdown.
+23. Added   - Added hotkey "R" to toggle Character Resistances dropdown.
+24. Added   - Ctrl 1 - 5 to store what you're holding in your left hand, right hand, 
+              and your currently selected spell. Keys 1 - 5 to return to that
+              stored equiping of items. 
+25. Added   - Attack Dummies outside of the armory in town. 
+26. Fixed   - Some effects against a target were being bounced back from target to source. 
+
+
+
+Version 0.09:
+1.  Fixed   - Added more error checking to data file value loading.
+2.  Fixed   - Improved startup speed. 
+3.  Fixed   - Added another potential fix for people getting "Error Allocating
+              Virtual Buffer" errors on startup. 
+4.  Fixed   - Problem where skill would increase damage of non-skilled item 
+              held in hand with correct item in the other hand. 
+5.  Fixed   - Problem where "+X to Skill Levels" would be added in to skill 
+              level when adding skill points.
+6.  Added   - David Gervais has added a bunch of new weapon pictures. 
+7.  Fixed   - Scroll spell level now increases with the level of the item. 
+8.  Fixed   - Scrolls wouldn't cast if you did not have mana. 
+9.  Changed - Decreased chance for magic and unique items to be found. 
+10. Fixed   - Stat Generator was erroring on startup. 
+11. Added   - Requirement for Items "Cannot Be Class". 
+12. Fixed   - You couldn't pick up stackable items if your inventory was full. 
+13. Fixed   - Summoned monsters would leave duplicates of themselves on old maps. 
+14. Fixed   - An item picked up by your pointer still counts towards your total 
+              weight. 
+15. Fixed   - Stacked items would show a red box when placing one on top of another. 
+16. Fixed   - Added a "Sling" weapon. 
+17. Fixed   - A poisoned status should block normal health increase. 
+18. Fixed   - Stacked items were not being stacked automatically if an existing 
+              stack was present. 
+19. Fixed   - Players will now gain experience from poison kills. 
+20. Fixed   - If a savegame slot directory does not exist, it will be created upon
+              saving.
+21. Fixed   - If had an item in hand and left a map, it would morph into something else. 
+22. Fixed   - Decreased monster speeds. 
+23. Fixed   - Removed empty slots between spells and scrolls in the Select Spell window. 
+24. Changed - Decreased the slowdown amount for being overweight.
+25. Changed - Changed the health and mana increase amount to be percentages of your total. 
+              You now regain 1% of your health and mana every 2 seconds. 
+26. Fixed   - Open corral door in the Desert couldn't be walked through. 
+
+
+
+Version 0.08:
+1.  Fixed   - Ranger has a misspelling in one of his skills.
+2.  Fixed   - Program would not be able to load its own maps. 
+
+
+
+Version 0.07:
+1.  Added   - David Gervais has added some new Fighter and Mage portraits. 
+2.  Fixed   - Sign in the city near the cemetary read "Tarlumain Caves". 
+3.  Fixed   - Removed descriptions for summoned monsters.
+4.  Fixed   - Summoned monsters will now follow you to other maps. 
+5.  Fixed   - Barbed attack is no longer permanent. 
+6.  Fixed   - Increased the hit points for people in Town. 
+7.  Fixed   - Detect Weakness and Dancing Lights spells had their icons swapped.
+8.  Fixed   - Increase stack sizes for Arrows, Bolts, Keys to 100. 
+9.  Fixed   - Stackable items will automatically stack when added to your inventory.
+10. Fixed   - Vials will now add permanent effects to your character. 
+11. Note    - Savegame, Map, and Character file formats have changed. Old ones are
+              no longer valid. You must create new characters and games with this
+              version. You should also delete all of the characters in your
+              Dungeon Odyssey \ Characters directory. Sorry!
+12. Fixed   - You can now use more extended characters in the savegame name. 
+13. Fixed   - Problem where savegames would not load on other machines. 
+14. Fixed   - "Invalid Index" when too many effects were being applied.
+15. Fixed   - Some of the bashed doors would not let you walk through them. 
+16. Fixed   - Some chests could be found in a locked open state. 
+17. Added   - Mana Regeneration effects for items. 
+18. Fixed   - Increased time for status effects such as poisoning. 
+19. Fixed   - Calculation for "Damage Generates Mana" now rounds up. 
+20. Fixed   - Summoned monsters will move away if you move towards them. 
+
+
+
+Version 0.06:
+1.  Fixed   - Evened out the monster damages at higher levels. 
+2.  Fixed   - Error in the StatGenerator which put the Difficulty Level too high.
+3.  Fixed   - Monster Health was not going up according to the Monster Class 
+              settings.
+4.  Fixed   - Spelling errors in the Module Text. 
+5.  Added   - Added "Display Frames Per Second" to the Options Menu. 
+6.  Fixed   - Wrapping of half a word to the next line in a paragraph.
+7.  Added   - Mouse-over help information on UI buttons in Main Window.
+8.  Fixed   - Revived characters were not showing their items correctly. 
+9.  Fixed   - You can now pick up gold even if your inventory is full. 
+10. Fixed   - Removed scrolls no longer show items in the spell selection buttons.
+11. Fixed   - "Invalid Index" when clicking on empty square in chest.
+12. Fixed   - Drink Health button no longer clicks when closing Store window. 
+13. Fixed   - Shields will now give you defense even in your right hand. 
+14. Fixed   - "List Index Out of Bounds" when deleting the last character in the 
+              revive list.
+15. Fixed   - Escape key no longer quits the game. 
+16. Fixed   - Summoned monsters will no longer attack friendly monsters and people. 
+17. Changed - Increased the cost modifier for items which have special effects.
+18. Fixed   - You no longer recieve experience for killing friendly monsters.
+19. Fixed   - You will receive experience from kills made by summoned monsters. 
+20. Changed - When you cast a scroll spell, and the scroll disappears, the selected
+              spell button will de-select. 
+
+
+
+Version 0.05:
+1.  Added   - Individual Monster sounds.
+2.  Fixed   - Crash when target monster died. 
+3.  Added   - Reasons to go to Snow and Desert Levels.
+4.  Added   - Music. 
+5.  Fixed   - Magic damage color is now purple. 
+6.  Fixed   - You can no longer see the decorations on walls
+              from the outside of the wall. 
+7.  Fixed   - Inventory boxes go red when you cannot place an item there.
+8.  Fixed   - You can only wield one weapon unless you have the 
+              skill to wield two. 
+9.  Fixed   - Options were not being stored from game to game. 
+10. Fixed   - You can now select old characters for use in new games. 
+11. Fixed   - All Monsters and Items will have their level offset by
+              the starting level of the character entering the module. 
+12. Fixed   - Page control is now working on the select spell window. 
+13. Fixed   - Store item levels are now dependent on the character's level. 
+14. Fixed   - Monsters now drop gold when killed.
+15. Changed - Savegame names are now stored in the savegame and not in the
+              registry.
+16. Added   - Scrolls now cast spells. 
+17. Added   - Autosave options.
+18. Changed - You will now need a torch in the Ice and Tarlumain Caves.
+19. Fixed   - Portrait picture now reflects your health.
+20. Added   - Traps to chests.
+21. Added   - Secret Doors.
+22. Added   - Infravision.
+23. Added   - Conversion spells. 
+24. Changed - Monster Target spells to Target Area. 
+25. Added   - Starting equipment for classes.
+26. Added   - Created Stat Generator.
+
+
+
+Version 0.04:
+1.  Added   - Monster Groups.
+2.  Fixed   - Sprite movement to be smoother.
+3.  Fixed   - The Select Character window would come up slowly.
+4.  Added   - Difficulty Selection window.
+5.  Changed - Register Window changed to Ordering Window.
+6.  Changed - Removed debug options from the Options Window.
+7.  Added   - Credits to the Main Menu.
+8.  Added   - Starting items carried for character classes.
+9.  Fixed   - Bows were not using up ammo.
+10. Fixed   - Damage from the arrow should take place after the hit.
+11. Fixed   - Sound for damage should happen just when sprite is displayed.
+12. Added   - Special damage for arrows and bolts.
+13. Added   - Bashing doors.
+14. Added   - Pick Locks.
+15. Fixed   - Items that require higher levels were showing up.
+16. Changed - Increased the chance to find ammo and potions.
+17. Changed - Increased the range for bows. 
+
+
+
+Version 0.03:
+1.  Added   - Chest can be opened and the chest window is displayed.
+2.  Added   - Summon spells are working. 
+              Two Remaining Problems: Summoned monsters don't follow 
+              you off the map. Summoned monsters will not get out of your 
+              way (they block you). 
+3.  Added   - All Skills (Always On Spells) are working.
+4.  Added   - Doors and Chests can be locked and require a certain type of
+              type. They key is automatically used when you right-click the
+              door or chest. 
+5.  Fixed   - Fixed problem where Bone level would not always all of its passages
+              connected.
+6.  Added   - Timed spell effects are working.
+7.  Fixed   - The music would play multiple times when loading a game. 
+8.  Fixed   - Some blocks showed in the Cave level.
+9.  Fixed   - Inventory window would stay open over the death window.
+10. Fixed   - There were multiple copies of Billy in the City.
+11. Changed - Consolidated the data files into a less redundant system. 
+12. Fixed   - The Crown of the Magis was being found on other maps. 
+13. Fixed   - You shouldn't be able to click buttons when a window is displayed in
+              the main window. 
+14. Fixed   - All values from Classes.txt are now being used. 
+15. Fixed   - Stacked items are now working properly. Currently, only arrows, bolts,
+              shot, and keys are stackable. 
+16. Added   - Added a debug window which will show all effects for the character and
+              nearby monsters. This is displayed by pressing CTRL-ALT-L.
+
+
+
+
+
+
+
+
+
+
+

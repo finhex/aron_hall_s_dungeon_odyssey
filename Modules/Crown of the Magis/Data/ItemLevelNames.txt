@@ -1,0 +1,57 @@
+=======================================================================================
+ITEM LEVEL NAMES DATA FILE
+=======================================================================================
+
+Item Level Min, Item Level Max:
+  The range of the item level that this name can be applied.
+
+Item Types:
+  Ammo, Amulet, Armor, Belt, Boots, Bow, Food, Gloves, Helm, Key, Misc, 
+  Potion, Ring, Scepter, Scroll, Shield, Staff, Treasure, Wand, Weapon
+
+Modifier Type:
+  Prefix, Suffix
+  Prefix: XXXXXXXXXX Sword
+  Suffix: Sword of XXXXXXXXXX
+
+Description:
+  General description of modifier. Replaces the XXXXXXXXX above as a prefix or suffix. 
+
+=======================================================================================
+*BEGIN*
+=======================================================================================
+
+Level Min                                            := 6  
+Level Max                                            := 10
+Item Type                                            := Amulet, Armor, Belt, Boots, Bow, Gloves, Helm, Scepter, Shield, Staff, Wand, Weapon
+Modifier Type                                        := Prefix
+Description                                          := Enchanted
+
+Level Min                                            := 11
+Level Max                                            := 15
+Item Type                                            := Amulet, Armor, Belt, Boots, Bow, Gloves, Helm, Scepter, Shield, Staff, Wand, Weapon
+Modifier Type                                        := Prefix
+Description                                          := Magical
+
+Level Min                                            := 16 
+Level Max                                            := 20
+Item Type                                            := Amulet, Armor, Belt, Boots, Bow, Gloves, Helm, Scepter, Shield, Staff, Wand, Weapon
+Modifier Type                                        := Prefix
+Description                                          := Prismatic
+
+Level Min                                            := 21  
+Level Max                                            := 25
+Item Type                                            := Amulet, Armor, Belt, Boots, Bow, Gloves, Helm, Scepter, Shield, Staff, Wand, Weapon
+Modifier Type                                        := Prefix
+Description                                          := Platinum
+
+Level Min                                            := 26
+Level Max                                            := 30
+Item Type                                            := Amulet, Armor, Belt, Boots, Bow, Gloves, Helm, Scepter, Shield, Staff, Wand, Weapon
+Modifier Type                                        := Prefix
+Description                                          := Holy
+
+=======================================================================================
+*END*
+=======================================================================================
+

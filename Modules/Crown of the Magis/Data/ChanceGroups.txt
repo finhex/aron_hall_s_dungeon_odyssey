@@ -1,0 +1,79 @@
+=======================================================================================
+CHANCE GROUPS DATA FILE
+=======================================================================================
+
+Item Type Percent Chance:
+  The chance that this item type will be placed on the map. All of the 
+  percentages should add up to a total of 100. 
+
+Locked Terrain Group Percent Chance:
+  The chance that each terrain of this locked terrain group will be set to 
+  locked on a new map. Only those terrain groups which are allowed by the tile
+  can be set locked. 
+
+Locked Terrain Group Percent Chance:
+  The chance that each terrain of this trapped terrain group will be set to 
+  trapped on a new map. Only those terrain groups which are allowed by the tile
+  can be set to trapped. 
+
+=======================================================================================
+*BEGIN*
+=======================================================================================
+
+Chance Group ID                                      := 1
+Number Of Item Types                                 := 20
+Item Type 1 Name                                     := Ammo
+Item Type 1 Percent Chance                           := 10
+Item Type 2 Name                                     := Amulet
+Item Type 2 Percent Chance                           := 2
+Item Type 3 Name                                     := Armor
+Item Type 3 Percent Chance                           := 6
+Item Type 4 Name                                     := Belt
+Item Type 4 Percent Chance                           := 2
+Item Type 5 Name                                     := Boots
+Item Type 5 Percent Chance                           := 2
+Item Type 6 Name                                     := Bow
+Item Type 6 Percent Chance                           := 4
+Item Type 7 Name                                     := Food
+Item Type 7 Percent Chance                           := 6
+Item Type 8 Name                                     := Gloves
+Item Type 8 Percent Chance                           := 4
+Item Type 9 Name                                     := Helm
+Item Type 9 Percent Chance                           := 4
+Item Type 10 Name                                    := Key
+Item Type 10 Percent Chance                          := 5
+Item Type 11 Name                                    := Misc
+Item Type 11 Percent Chance                          := 4
+Item Type 12 Name                                    := Potion
+Item Type 12 Percent Chance                          := 13
+Item Type 13 Name                                    := Ring
+Item Type 13 Percent Chance                          := 5
+Item Type 14 Name                                    := Scepter
+Item Type 14 Percent Chance                          := 2
+Item Type 15 Name                                    := Scroll
+Item Type 15 Percent Chance                          := 6
+Item Type 16 Name                                    := Shield
+Item Type 16 Percent Chance                          := 6
+Item Type 17 Name                                    := Staff
+Item Type 17 Percent Chance                          := 3
+Item Type 18 Name                                    := Treasure
+Item Type 18 Percent Chance                          := 5
+Item Type 19 Name                                    := Wand
+Item Type 19 Percent Chance                          := 3
+Item Type 20 Name                                    := Weapon
+Item Type 20 Percent Chance                          := 8
+Number Of Locked Terrain Groups                      := 3
+Locked Terrain Group 1 Name                          := Chests
+Locked Terrain Group 1 Percent Chance                := 20
+Locked Terrain Group 2 Name                          := Doors
+Locked Terrain Group 2 Percent Chance                := 10
+Locked Terrain Group 3 Name                          := City Gate
+Locked Terrain Group 3 Percent Chance                := 100
+Number Of Trapped Terrain Groups                     := 1
+Trapped Terrain Group 1 Name                         := Chests
+Trapped Terrain Group 1 Percent Chance               := 10
+
+=======================================================================================
+*END*
+=======================================================================================
+

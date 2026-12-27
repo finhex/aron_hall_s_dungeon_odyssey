@@ -1,0 +1,38 @@
+=======================================================================================
+MONSTER RANDOM ITEMS CARRIED DATA FILE
+=======================================================================================
+
+
+=======================================================================================
+*BEGIN*
+=======================================================================================
+
+Item Base Chance                                        := 10
+Item Chance Per Monster Level                           := 2
+Number Of Possible Item Classes                         := 12
+Item Class 1 Name                                       := Potion Red 1
+Item Class 2 Name                                       := Potion Red 2
+Item Class 3 Name                                       := Potion Red 3
+Item Class 4 Name                                       := Potion Red 4
+Item Class 5 Name                                       := Potion Red 5
+Item Class 6 Name                                       := Potion Red 6
+Item Class 7 Name                                       := Potion Red 7
+Item Class 8 Name                                       := Potion Red 8
+Item Class 9 Name                                       := Potion Red 9
+Item Class 10 Name                                      := Potion Red 10
+Item Class 11 Name                                      := Potion Red 11
+Item Class 12 Name                                      := Potion Red 12
+
+Item Base Chance                                        := 10
+Item Chance Per Monster Level                           := 2
+Number Of Possible Item Classes                         := 6
+Item Class 1 Name                                       := Potion Blue 1
+Item Class 2 Name                                       := Potion Blue 2
+Item Class 3 Name                                       := Potion Blue 3
+Item Class 4 Name                                       := Potion Blue 4
+Item Class 5 Name                                       := Potion Blue 5
+Item Class 6 Name                                       := Potion Blue 6
+
+=======================================================================================
+*END*
+=======================================================================================

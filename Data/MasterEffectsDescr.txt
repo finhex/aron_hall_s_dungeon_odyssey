@@ -1,0 +1,84 @@
+  // Effects the monster itself.
+  Attack Ignores Targets Defense:         Pct   Target Defense reduced by Min% to Max% for attack
+  Attack Ability:                         Val   +Min to +Max to Attack Ability
+  Attacker Takes Damage:                  Val   Attacker Takes Damage of Min to Max
+  Bash Doors:                             Pct   Min% to Max% chance to open a locked or stuck door.
+  Cold Resist:                            Pct   Cold Resist +Min% to +Max%
+  Constitution:                           Val   +Min to +Max to Constitution
+  Create Food:                            Val   Min value of food created.
+  Cure Disease:                           Pct   Min% to Max% chance to cure disease.
+  Damage:                                 Pct   +Min% to +Max% Damage
+  Damage All:                             Pct   +Min% to all damage types. 
+  Damage Generates Mana:                  Pct   Min% to Max% Damage taken Goes to Mana  
+  Damage Reduction:                       Val   Damage Reduced by Min to Max
+  Decrease Current Hunger:                Val   -Min to current hunger. 
+  Defense Ability:                        Pct   +Min% to +Max% Defense Ability
+  Detect Evil:                            Val   Min radius that monsters can be seen. 
+  Detect Secret Doors:                    Pct   Min% to Max% chance to detect secret doors when nearby.
+  Detect Traps:                           Pct   Min% to Max% chance to detect traps when nearby.
+  Dexterity:                              Val   +Min to +Max to Dexterity
+  Each Kill Regenerates Mana:             Val   +Min to +Max Points of Mana After Each Kill
+  Fire Resist:                            Pct   Fire Resist +Min% to +Max%
+  Gold Value:                             Pct   +Min% to +Max% to Gold Value
+  Hunger:                                 Val   +Min to maximum hunger.
+  Intelligence:                           Val   +Min to +Max to Intelligence
+  Life:                                   Val   +Min to +Max to Life 
+  Life Current:                           Val   +Min to +Max to Current Life Amount 
+  Life Regeneration:                      Val   Replenish Life +Min% to +Max%
+  Life Stolen:                            Pct   Min% to Max% Life Stolen Per Hit
+  Light Radius:                           Val   +Min to +Max to Light Radius
+  Lightning Resist:                       Pct   Lightning Resist +Min% to +Max%
+  Magic Resist:                           Pct   Magic Resist +Min% to +Max%
+  Mana:                                   Val   +Min to Max to Mana
+  Mana Regeneration:                      Pct   +Min% to +Max% Mana regeneration.
+  Mana Current:                           Val   +Min to Max to Current Mana Amount
+  Mana Stolen:                            Pct   Min% to Max% Mana Stolen Per Hit
+  Maximum Damage:                         Val   +Min to +Max to Maximum Damage
+  Minimum Damage:                         Val   +Min to +Max to Minimum Damage 
+  More Gold:                              Pct   Min% to Max% Extra Gold From Monsters
+  Pick Locks:                             Pct   Min% to Max% chance to open a locked door.
+  Physical Resist:                        Pct   Physical Resist +Min% to +Max%
+  Poison Length Reduction:                Pct   Poison Length Reduced by Min% to Max%
+  Poison Resist:                          Pct   Poison Resist +Min% to +Max%   
+  Reduce Attack Ability:                  Val   -Min to -Max to Attack Ability
+  Reduce Damage:                          Pct   -Min% to damage.
+  Reduce Defense Ability:                 Val   -Min to -Max to Defense. 
+  Reduce Movement:                        Val   -Min to movement rate.
+  Reduce Resist All:                      Pct   -Min% to -Max% to all resistances
+  Reduced Detection Chance:               Pct   -Min% to -Max% chance to be detected by enemies.
+  Remove Curse:                           Pct   Min% chance to remove curses on monster.
+  Resist All:                             Pct   +Min% to +Max% to each Resistance
+  Skill Levels:                           Val   +Min to +Max to Sorceress Skill Levels
+  Strength:                               Val   +Min to +Max to Strength
+  Two Weapons:                            Val   Character can use two weapons at a time.
+  Weight:                                 Val   +Min to maximum weight that can be carried.  
+
+  // Damage against a target.
+  Cold Damage:                            Val   Adds Min to Max Cold Damage,  Cold Duration: 5 seconds
+  Fire Damage:                            Val   Adds Min to Max Fire Damage 
+  Lightning Damage:                       Val   Adds Min to Max Lightning Damage
+  Magic Damage:                           Val   Adds Min to Max Magic Damage 
+  Poison Damage:                          Val   Adds Min to Max Poison Damage over 3 Seconds
+  Dispel Undead:                          Pct   Min to Max damage to undead. 
+
+  // Effects applied to target.
+  Blind Target:                           Pct   Min% chance to blind target. 
+  Cause Sleep:                            Pct   Min% chance to cause monster to sleep. 
+  Change Allegiance:                      Pct   Min% chance to change allegiance of monster.
+  Make Monsters Flee:                     Pct   Min% to Max% Chance for Monster to Flee
+  Paralyze Target:                        Pct   Min% chance to blind target. 
+  Reduce Target Movement:                 Val   -Min to target's movement rate. 
+  Reduce Target Defense:                  Val   -Min to -Max to target's Defense Per Hit
+  Reduce Target Resist All:               Pct   -Min% to -Max% to all target Monster resistances
+  Reduce Target Attack Ability:           Val   -Min to -Max to target's Attack Ability
+  Reduce Target Damage:                   Pct   -Min% to target's damage.
+
+  // Only effect monsters at startup.
+  Monster Increase Health                 Pct   Min% to Max% increase in Monster's Health 
+  Monster Increase Attack Ability         Pct   Min% to Max% increase in Monster's Attack Ability
+  Monster Increase Defense Ability        Pct   Min% to Max% increase in Monster's Defense Ability
+  Monster Increase Min Damage             Pct   Min% to Max% increase in Monster's Minimum Damage
+  Monster Increase Max Damage             Pct   Min% to Max% increase in Monster's Maximum Damage
+  Monster Increase Move Speed             Pct   Min% to Max% increase in Monster's Move Speed
+  Monster Increase Attack Speed           Pct   Min% to Max% increase in Monster's Attack Speed
+

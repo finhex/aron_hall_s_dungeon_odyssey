@@ -1,0 +1,63 @@
+=======================================================================================
+UNIQUE ITEMS NAMES DATA FILE
+=======================================================================================
+
+
+=======================================================================================
+*BEGIN*
+=======================================================================================
+
+Level Min                                            := 1  
+Level Max                                            := 100
+Number of Modifiers                                  := 2
+Number of Names                                      := 20
+Name 1                                               := Lord Azerhoth's
+Name 2                                               := Lord Barton's
+Name 3                                               := Lord Tomak's
+Name 4                                               := Lord Lunarka's
+Name 5                                               := Lord Grimwold's
+Name 6                                               := Warlord Darkon's
+Name 7                                               := Warlord Takra's
+Name 8                                               := Warlord Hissra's
+Name 9                                               := Warlord Krinal's
+Name 10                                              := Warlord Yuladra's
+Name 11                                              := Prince Kretak's
+Name 12                                              := Prince Bardo's
+Name 13                                              := Prince Sithrul's
+Name 14                                              := Prince Mulrath's
+Name 15                                              := Prince Nergil's
+Name 16                                              := Battlemaster Jorath's
+Name 17                                              := Battlemaster Gregor's
+Name 18                                              := Battlemaster Earkin's
+Name 19                                              := Battlemaster Warath's
+Name 20                                              := Battlemaster Queskin's
+
+Level Min                                            := 1  
+Level Max                                            := 100
+Number of Modifiers                                  := 3
+Number of Names                                      := 20
+Name 1                                               := King Partok's
+Name 2                                               := King Ulternoth's
+Name 3                                               := King Mumark's
+Name 4                                               := King Putrad's
+Name 5                                               := King Rextat's
+Name 6                                               := Queen Melissa's
+Name 7                                               := Queen Nefirtiri's
+Name 8                                               := Queen Ultrana's
+Name 9                                               := Queen Desmona's
+Name 10                                              := Queen Deidrassa's
+Name 11                                              := Overlord Barkil's
+Name 12                                              := Overlord Reshrak's
+Name 13                                              := Overlord Fishrish's
+Name 14                                              := Overlord Xithran's
+Name 15                                              := Overlord Tyrik's
+Name 16                                              := Godling Hurath's
+Name 17                                              := Godling Mumrul's
+Name 18                                              := Godling Larnak's
+Name 19                                              := Godling Visrith's
+Name 20                                              := Godling Morkan's
+
+=======================================================================================
+*END*
+=======================================================================================
+

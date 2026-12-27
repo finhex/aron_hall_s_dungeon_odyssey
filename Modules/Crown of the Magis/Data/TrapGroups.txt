@@ -1,0 +1,110 @@
+=======================================================================================
+TRAP GROUPS DATA FILE
+=======================================================================================
+
+
+=======================================================================================
+*BEGIN*
+=======================================================================================
+
+Trap Group Name                                      := Basic Traps
+Number Of Trap Types                                 := 1
+Trap Type 1 Name                                     := Spike
+Trap Type 1 Damage Amount Min                        := 1 
+Trap Type 1 Damage Amount Max                        := 4
+Trap Type 1 Damage Amount Per Level Modifier         := 4
+Trap Type 1 Damage Maximum Range                     := 0
+Trap Type 1 Damage Firing FX                         := None
+Trap Type 1 Number of Effects                        := 0
+
+Trap Group Name                                      := Advanced Traps
+Number Of Trap Types                                 := 7
+Trap Type 1 Name                                     := Spike
+Trap Type 1 Damage Amount Min                        := 11
+Trap Type 1 Damage Amount Max                        := 20 
+Trap Type 1 Damage Amount Per Level Modifier         := 5
+Trap Type 1 Damage Maximum Range                     := 0
+Trap Type 1 Damage Firing FX                         := None
+Trap Type 1 Number of Effects                        := 0
+Trap Type 2 Name                                     := Poison Dart
+Trap Type 2 Damage Amount Min                        := 0
+Trap Type 2 Damage Amount Max                        := 0 
+Trap Type 2 Damage Amount Per Level Modifier         := 0
+Trap Type 2 Damage Maximum Range                     := 0
+Trap Type 2 Damage Firing FX                         := None
+Trap Type 2 Number of Effects                        := 1
+Trap Type 2 Effect 1 Type                            := Poison Damage
+Trap Type 2 Effect 1 Min Amount                      := 5
+Trap Type 2 Effect 1 Max Amount                      := 10
+Trap Type 2 Effect 1 Per Level Modifier Type         := Number
+Trap Type 2 Effect 1 Min Amt Per Level Modifier      := 5
+Trap Type 2 Effect 1 Max Amt Per Level Modifier      := 5
+Trap Type 3 Name                                     := Acid
+Trap Type 3 Damage Amount Min                        := 0
+Trap Type 3 Damage Amount Max                        := 0 
+Trap Type 3 Damage Amount Per Level Modifier         := 0
+Trap Type 3 Damage Maximum Range                     := 0
+Trap Type 3 Damage Firing FX                         := None
+Trap Type 3 Number of Effects                        := 1
+Trap Type 3 Effect 1 Type                            := Fire Damage
+Trap Type 3 Effect 1 Min Amount                      := 5
+Trap Type 3 Effect 1 Max Amount                      := 10
+Trap Type 3 Effect 1 Per Level Modifier Type         := Number
+Trap Type 3 Effect 1 Min Amt Per Level Modifier      := 5
+Trap Type 3 Effect 1 Max Amt Per Level Modifier      := 5
+Trap Type 4 Name                                     := Ice Dart
+Trap Type 4 Damage Amount Min                        := 0
+Trap Type 4 Damage Amount Max                        := 0 
+Trap Type 4 Damage Amount Per Level Modifier         := 0
+Trap Type 4 Damage Maximum Range                     := 0
+Trap Type 4 Damage Firing FX                         := None
+Trap Type 4 Number of Effects                        := 1
+Trap Type 4 Effect 1 Type                            := Cold Damage
+Trap Type 4 Effect 1 Min Amount                      := 5
+Trap Type 4 Effect 1 Max Amount                      := 10
+Trap Type 4 Effect 1 Per Level Modifier Type         := Number
+Trap Type 4 Effect 1 Min Amt Per Level Modifier      := 5
+Trap Type 4 Effect 1 Max Amt Per Level Modifier      := 5
+Trap Type 5 Name                                     := Fire Dart
+Trap Type 5 Damage Amount Min                        := 0
+Trap Type 5 Damage Amount Max                        := 0 
+Trap Type 5 Damage Amount Per Level Modifier         := 0
+Trap Type 5 Damage Maximum Range                     := 0
+Trap Type 5 Damage Firing FX                         := None
+Trap Type 5 Number of Effects                        := 1
+Trap Type 5 Effect 1 Type                            := Fire Damage
+Trap Type 5 Effect 1 Min Amount                      := 5
+Trap Type 5 Effect 1 Max Amount                      := 10
+Trap Type 5 Effect 1 Per Level Modifier Type         := Number
+Trap Type 5 Effect 1 Min Amt Per Level Modifier      := 5
+Trap Type 5 Effect 1 Max Amt Per Level Modifier      := 5
+Trap Type 6 Name                                     := Magic Spell
+Trap Type 6 Damage Amount Min                        := 0
+Trap Type 6 Damage Amount Max                        := 0 
+Trap Type 6 Damage Amount Per Level Modifier         := 0
+Trap Type 6 Damage Maximum Range                     := 0
+Trap Type 6 Damage Firing FX                         := None
+Trap Type 6 Number of Effects                        := 1
+Trap Type 6 Effect 1 Type                            := Magic Damage
+Trap Type 6 Effect 1 Min Amount                      := 5
+Trap Type 6 Effect 1 Max Amount                      := 10
+Trap Type 6 Effect 1 Per Level Modifier Type         := Number
+Trap Type 6 Effect 1 Min Amt Per Level Modifier      := 5
+Trap Type 6 Effect 1 Max Amt Per Level Modifier      := 5
+Trap Type 7 Name                                     := Shock Trap
+Trap Type 7 Damage Amount Min                        := 0
+Trap Type 7 Damage Amount Max                        := 0 
+Trap Type 7 Damage Amount Per Level Modifier         := 0
+Trap Type 7 Damage Maximum Range                     := 0
+Trap Type 7 Damage Firing FX                         := None
+Trap Type 7 Number of Effects                        := 1
+Trap Type 7 Effect 1 Type                            := Lightning Damage
+Trap Type 7 Effect 1 Min Amount                      := 5
+Trap Type 7 Effect 1 Max Amount                      := 10
+Trap Type 7 Effect 1 Per Level Modifier Type         := Number
+Trap Type 7 Effect 1 Min Amt Per Level Modifier      := 5
+Trap Type 7 Effect 1 Max Amt Per Level Modifier      := 5
+
+=======================================================================================
+*END*
+=======================================================================================

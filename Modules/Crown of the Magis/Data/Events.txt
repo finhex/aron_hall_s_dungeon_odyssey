@@ -1,0 +1,394 @@
+=======================================================================================
+EVENTS DATA FILE
+=======================================================================================
+
+Event Enabled:
+  This event can be triggered. 
+
+Event Permanent:
+  If false, this event is disabled after its triggered. 
+
+Trigger X Type:
+  Item Given To Monster
+  Monster Killed
+  Monster Talked To About Topic
+  Quest Completed
+
+  //Character At Location
+  //Action At Location
+  //Item And Action At Location
+  //Monster at Location
+  //Spell Cast At Location
+  //Terrain Destroyed At Location
+  //Map Load
+  //Quest Completed
+
+Result X Type:
+  Quest Completed
+  Quest Failed
+  Quest Visible True
+  Quest Visible False
+  Display Text
+  End Game
+  Play Music
+
+  //Transport Character
+  //Change Terrain
+  //Move Item
+  //Move Monster
+  //Enable/Disable Event
+  //Record Time
+  //Change Talk
+  //Display Special Effect
+
+
+Monster Event IDs:
+  1 - Turik                    (Town)
+  2 - Azrad                    (Town) 
+  3 - Borkin                   (Town)
+  4 - Lord Sertis              (TempleEnd)
+  5 - Little Billy             (City)
+  6 - Giant Cave Worm          (Cave)
+  7 - Orc King                 (TemplePortal) 
+  8 - Frost Giant              (Snow)
+
+Item Event IDs:
+  1 - Crown of the Magis       (TempleEnd)
+  2 - Silver Wand of Yardul    (DungeonMid)
+
+
+=======================================================================================
+*BEGIN*
+=======================================================================================
+
+// Complete Quest: Crown of the Magis
+Event ID                                             := 1
+Event Enabled                                        := True
+Event Permanent                                      := False
+Number of Triggers                                   := 1
+Trigger 1 Type                                       := Item Given To Monster
+Trigger 1 Xpos                                       := 0  
+Trigger 1 Ypos                                       := 0
+Trigger 1 Action Type                                := None
+Trigger 1 Monster Event ID                           := 1
+Trigger 1 Item Event ID                              := 1
+Trigger 1 Spell ID                                   := 0
+Trigger 1 Topic ID                                   := 0
+Trigger 1 Quest ID                                   := 0
+Number of Results                                    := 4
+Result 1 Type                                        := Quest Completed
+Result 1 Xpos                                        := 0
+Result 1 Ypos                                        := 0
+Result 1 New Terrain ID                              := 0
+Result 1 Item Event ID                               := 0
+Result 1 Monster Event ID                            := 0
+Result 1 Music Filename                              := None
+Result 1 Text Title                                  := None
+Result 1 Number of Text Paragraphs                   := 0
+Result 1 Disable Event From                          := 0
+Result 1 Disable Event To                            := 0
+Result 1 Enable Event From                           := 0
+Result 1 Enable Event To                             := 0
+Result 1 New Talk ID                                 := 0
+Result 1 Quest ID                                    := 1
+Result 2 Type                                        := Play Music
+Result 2 Xpos                                        := 0
+Result 2 Ypos                                        := 0
+Result 2 New Terrain ID                              := 0
+Result 2 Item Event ID                               := 0
+Result 2 Monster Event ID                            := 0
+Result 2 Music Filename                              := Victory.mp3 
+Result 2 Text Title                                  := None
+Result 2 Number of Text Paragraphs                   := 0
+Result 2 Disable Event From                          := 0
+Result 2 Disable Event To                            := 0
+Result 2 Enable Event From                           := 0
+Result 2 Enable Event To                             := 0
+Result 2 New Talk ID                                 := 0
+Result 2 Quest ID                                    := 0
+Result 3 Type                                        := Display Text
+Result 3 Xpos                                        := 0
+Result 3 Ypos                                        := 0
+Result 3 New Terrain ID                              := 0
+Result 3 Item Event ID                               := 0
+Result 3 Monster Event ID                            := 0
+Result 3 Music Filename                              := None
+Result 3 Text Title                                  := Crown of the Magis (Conclusion)
+Result 3 Number of Text Paragraphs                   := 2
+Result 3 Text Paragraph 1                            := With the delivery of the Crown to Turik, your quest was over. Several weeks later you look back on the events of those days with a warm feeling. Turik was a loyal servant of King Kurtan and he immediately set off towards the imperial palace. Within days King Kurtan had the crown once again. 
+Result 3 Text Paragraph 2                            := King Kurtan used the awesome power of the crown to send the undead army back to its dark slumber. The entire kingdom spent several days in celebration at the behest of the King. A week after delivering the crown, you were summoned to the palace for an audience with the royal court. In recognition of your valiant deeds, the King payed you handsomely and conveyed on you the title of Duke. Now with lands of your own, your life as a mercenary was over. You settled down for a long deserved rest. 
+Result 3 Disable Event From                          := 0
+Result 3 Disable Event To                            := 0
+Result 3 Enable Event From                           := 0
+Result 3 Enable Event To                             := 0
+Result 3 New Talk ID                                 := 0
+Result 3 Quest ID                                    := 0
+Result 4 Type                                        := End Game
+Result 4 Xpos                                        := 0
+Result 4 Ypos                                        := 0
+Result 4 New Terrain ID                              := 0
+Result 4 Item Event ID                               := 0
+Result 4 Monster Event ID                            := 0
+Result 4 Music Filename                              := None
+Result 4 Text Title                                  := None
+Result 4 Number of Text Paragraphs                   := 0
+Result 4 Disable Event From                          := 0
+Result 4 Disable Event To                            := 0
+Result 4 Enable Event From                           := 0
+Result 4 Enable Event To                             := 0
+Result 4 New Talk ID                                 := 0
+Result 4 Quest ID                                    := 0
+
+// Visible Quest: Lost Billy
+Event ID                                             := 2
+Event Enabled                                        := True
+Event Permanent                                      := False
+Number of Triggers                                   := 1
+Trigger 1 Type                                       := Monster Talked To About Topic
+Trigger 1 Xpos                                       := 0  
+Trigger 1 Ypos                                       := 0
+Trigger 1 Action Type                                := None
+Trigger 1 Monster Event ID                           := 3
+Trigger 1 Item Event ID                              := 0
+Trigger 1 Spell ID                                   := 0
+Trigger 1 Topic ID                                   := 3
+Trigger 1 Quest ID                                   := 0
+Number of Results                                    := 1
+Result 1 Type                                        := Quest Visible True
+Result 1 Xpos                                        := 0
+Result 1 Ypos                                        := 0
+Result 1 New Terrain ID                              := 0
+Result 1 Item Event ID                               := 0
+Result 1 Monster Event ID                            := 0
+Result 1 Music Filename                              := None
+Result 1 Text Title                                  := None
+Result 1 Number of Text Paragraphs                   := 0
+Result 1 Disable Event From                          := 0
+Result 1 Disable Event To                            := 0
+Result 1 Enable Event From                           := 0
+Result 1 Enable Event To                             := 0
+Result 1 New Talk ID                                 := 0
+Result 1 Quest ID                                    := 2
+
+// Complete Quest: Lost Billy
+Event ID                                             := 3
+Event Enabled                                        := True
+Event Permanent                                      := False
+Number of Triggers                                   := 1
+Trigger 1 Type                                       := Monster Talked To About Topic
+Trigger 1 Xpos                                       := 0  
+Trigger 1 Ypos                                       := 0
+Trigger 1 Action Type                                := None
+Trigger 1 Monster Event ID                           := 5
+Trigger 1 Item Event ID                              := 0
+Trigger 1 Spell ID                                   := 0
+Trigger 1 Topic ID                                   := 1
+Trigger 1 Quest ID                                   := 0
+Number of Results                                    := 1
+Result 1 Type                                        := Quest Completed
+Result 1 Xpos                                        := 0
+Result 1 Ypos                                        := 0
+Result 1 New Terrain ID                              := 0
+Result 1 Item Event ID                               := 0
+Result 1 Monster Event ID                            := 0
+Result 1 Music Filename                              := None
+Result 1 Text Title                                  := None
+Result 1 Number of Text Paragraphs                   := 0
+Result 1 Disable Event From                          := 0
+Result 1 Disable Event To                            := 0
+Result 1 Enable Event From                           := 0
+Result 1 Enable Event To                             := 0
+Result 1 New Talk ID                                 := 0
+Result 1 Quest ID                                    := 2
+
+// Visible Quest: The Cave Worm
+Event ID                                             := 4
+Event Enabled                                        := True
+Event Permanent                                      := False
+Number of Triggers                                   := 1
+Trigger 1 Type                                       := Monster Talked To About Topic
+Trigger 1 Xpos                                       := 0  
+Trigger 1 Ypos                                       := 0
+Trigger 1 Action Type                                := None
+Trigger 1 Monster Event ID                           := 2
+Trigger 1 Item Event ID                              := 0
+Trigger 1 Spell ID                                   := 0
+Trigger 1 Topic ID                                   := 4
+Trigger 1 Quest ID                                   := 0
+Number of Results                                    := 1
+Result 1 Type                                        := Quest Visible True
+Result 1 Xpos                                        := 0
+Result 1 Ypos                                        := 0
+Result 1 New Terrain ID                              := 0
+Result 1 Item Event ID                               := 0
+Result 1 Monster Event ID                            := 0
+Result 1 Music Filename                              := None
+Result 1 Text Title                                  := None
+Result 1 Number of Text Paragraphs                   := 0
+Result 1 Disable Event From                          := 0
+Result 1 Disable Event To                            := 0
+Result 1 Enable Event From                           := 0
+Result 1 Enable Event To                             := 0
+Result 1 New Talk ID                                 := 0
+Result 1 Quest ID                                    := 3
+
+// Complete Quest: The Cave Worm
+Event ID                                             := 5
+Event Enabled                                        := True
+Event Permanent                                      := False
+Number of Triggers                                   := 1
+Trigger 1 Type                                       := Monster Killed
+Trigger 1 Xpos                                       := 0  
+Trigger 1 Ypos                                       := 0
+Trigger 1 Action Type                                := None
+Trigger 1 Monster Event ID                           := 6
+Trigger 1 Item Event ID                              := 0
+Trigger 1 Spell ID                                   := 0
+Trigger 1 Topic ID                                   := 0
+Trigger 1 Quest ID                                   := 0
+Number of Results                                    := 1
+Result 1 Type                                        := Quest Completed
+Result 1 Xpos                                        := 0
+Result 1 Ypos                                        := 0
+Result 1 New Terrain ID                              := 0
+Result 1 Item Event ID                               := 0
+Result 1 Monster Event ID                            := 0
+Result 1 Music Filename                              := None
+Result 1 Text Title                                  := None
+Result 1 Number of Text Paragraphs                   := 0
+Result 1 Disable Event From                          := 0
+Result 1 Disable Event To                            := 0
+Result 1 Enable Event From                           := 0
+Result 1 Enable Event To                             := 0
+Result 1 New Talk ID                                 := 0
+Result 1 Quest ID                                    := 3
+
+// Visible Quest: The Silver Wand of Yardul
+Event ID                                             := 6
+Event Enabled                                        := True
+Event Permanent                                      := False
+Number of Triggers                                   := 1
+Trigger 1 Type                                       := Monster Talked To About Topic
+Trigger 1 Xpos                                       := 0  
+Trigger 1 Ypos                                       := 0
+Trigger 1 Action Type                                := None
+Trigger 1 Monster Event ID                           := 2
+Trigger 1 Item Event ID                              := 0
+Trigger 1 Spell ID                                   := 0
+Trigger 1 Topic ID                                   := 5
+Trigger 1 Quest ID                                   := 0
+Number of Results                                    := 1
+Result 1 Type                                        := Quest Visible True
+Result 1 Xpos                                        := 0
+Result 1 Ypos                                        := 0
+Result 1 New Terrain ID                              := 0
+Result 1 Item Event ID                               := 0
+Result 1 Monster Event ID                            := 0
+Result 1 Music Filename                              := None
+Result 1 Text Title                                  := None
+Result 1 Number of Text Paragraphs                   := 0
+Result 1 Disable Event From                          := 0
+Result 1 Disable Event To                            := 0
+Result 1 Enable Event From                           := 0
+Result 1 Enable Event To                             := 0
+Result 1 New Talk ID                                 := 0
+Result 1 Quest ID                                    := 4
+
+// Complete Quest: The Silver Wand of Yardul
+Event ID                                             := 7
+Event Enabled                                        := True
+Event Permanent                                      := False
+Number of Triggers                                   := 1
+Trigger 1 Type                                       := Item Given To Monster
+Trigger 1 Xpos                                       := 0  
+Trigger 1 Ypos                                       := 0
+Trigger 1 Action Type                                := None
+Trigger 1 Monster Event ID                           := 2
+Trigger 1 Item Event ID                              := 2
+Trigger 1 Spell ID                                   := 0
+Trigger 1 Topic ID                                   := 0
+Trigger 1 Quest ID                                   := 0
+Number of Results                                    := 1
+Result 1 Type                                        := Quest Completed
+Result 1 Xpos                                        := 0
+Result 1 Ypos                                        := 0
+Result 1 New Terrain ID                              := 0
+Result 1 Item Event ID                               := 0
+Result 1 Monster Event ID                            := 0
+Result 1 Music Filename                              := None
+Result 1 Text Title                                  := None
+Result 1 Number of Text Paragraphs                   := 0
+Result 1 Disable Event From                          := 0
+Result 1 Disable Event To                            := 0
+Result 1 Enable Event From                           := 0
+Result 1 Enable Event To                             := 0
+Result 1 New Talk ID                                 := 0
+Result 1 Quest ID                                    := 4
+
+// Visible Quest: King of the Orcs
+Event ID                                             := 8
+Event Enabled                                        := True
+Event Permanent                                      := False
+Number of Triggers                                   := 1
+Trigger 1 Type                                       := Monster Talked To About Topic
+Trigger 1 Xpos                                       := 0  
+Trigger 1 Ypos                                       := 0
+Trigger 1 Action Type                                := None
+Trigger 1 Monster Event ID                           := 3
+Trigger 1 Item Event ID                              := 0
+Trigger 1 Spell ID                                   := 0
+Trigger 1 Topic ID                                   := 4
+Trigger 1 Quest ID                                   := 0
+Number of Results                                    := 1
+Result 1 Type                                        := Quest Visible True
+Result 1 Xpos                                        := 0
+Result 1 Ypos                                        := 0
+Result 1 New Terrain ID                              := 0
+Result 1 Item Event ID                               := 0
+Result 1 Monster Event ID                            := 0
+Result 1 Music Filename                              := None
+Result 1 Text Title                                  := None
+Result 1 Number of Text Paragraphs                   := 0
+Result 1 Disable Event From                          := 0
+Result 1 Disable Event To                            := 0
+Result 1 Enable Event From                           := 0
+Result 1 Enable Event To                             := 0
+Result 1 New Talk ID                                 := 0
+Result 1 Quest ID                                    := 5
+
+// Complete Quest: King of the Orcs
+Event ID                                             := 9
+Event Enabled                                        := True
+Event Permanent                                      := False
+Number of Triggers                                   := 1
+Trigger 1 Type                                       := Monster Killed
+Trigger 1 Xpos                                       := 0  
+Trigger 1 Ypos                                       := 0
+Trigger 1 Action Type                                := None
+Trigger 1 Monster Event ID                           := 7
+Trigger 1 Item Event ID                              := 0
+Trigger 1 Spell ID                                   := 0
+Trigger 1 Topic ID                                   := 0
+Trigger 1 Quest ID                                   := 0
+Number of Results                                    := 1
+Result 1 Type                                        := Quest Completed
+Result 1 Xpos                                        := 0
+Result 1 Ypos                                        := 0
+Result 1 New Terrain ID                              := 0
+Result 1 Item Event ID                               := 0
+Result 1 Monster Event ID                            := 0
+Result 1 Music Filename                              := None
+Result 1 Text Title                                  := None
+Result 1 Number of Text Paragraphs                   := 0
+Result 1 Disable Event From                          := 0
+Result 1 Disable Event To                            := 0
+Result 1 Enable Event From                           := 0
+Result 1 Enable Event To                             := 0
+Result 1 New Talk ID                                 := 0
+Result 1 Quest ID                                    := 5
+
+=======================================================================================
+*END*
+=======================================================================================
+
+

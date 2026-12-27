@@ -1,0 +1,22 @@
+Controls for Dungeon Odyssey
+-----------------------------------------------
+
+Left Mouse Button    Move Character to Location
+Right Mouse Button   Attack, Open Door, Talk, Smash, etc.
+
+F1 - F10             Select Spell 1 - 8
+F11                  Drink Health Potion 
+F12                  Drink Mana Potion 
+G                    Game Menu
+Q                    Quests
+M                    Map
+C                    Statistics
+S                    Spell\Skill List
+B                    Spell\Skill Selection
+I                    Inventory Dropdown
+R                    Character Resistances Dropdown
+
+Ctrl 1 - 5           Store current weapon configuration. 
+1 - 5                Return to stored weapon configuration. 
+
+
